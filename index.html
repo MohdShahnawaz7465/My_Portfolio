@@ -1,40 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="cream">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mohd Shahnawaz — Full-Stack & Applied AI Engineer</title>
   <meta name="description" content="Portfolio of Mohd Shahnawaz. B.Tech CS & IT undergraduate specializing in Applied AI, Computer Vision (YOLO11, EfficientNet), RAG pipelines (ChromaDB), and Full-Stack Engineering." />
-  <meta name="keywords" content="Mohd Shahnawaz, AI Engineer, Machine Learning, Computer Vision, YOLO11, ChromaDB, FastAPI, React, Full Stack Developer, GL Bajaj" />
+  <meta name="keywords" content="Mohd Shahnawaz, AI Engineer, Machine Learning, Computer Vision, YOLO11, ChromaDB, FastAPI, React, Full Stack Developer, GL Bajaj, CodeChef, Codeforces" />
   <link rel="icon" href="img/hero-photo.jpg" />
 
-  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono (Aahil Khan typography) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
     /* ==========================================================================
-       CSS VARIABLES & THEME SETUP (Aahil Khan Minimalist Dark + Iridescent Glow)
+       CSS VARIABLES — AAHIL KHAN WARM CREAM / PAPER THEME + REFINED SHADOWS
        ========================================================================== */
     :root {
-      --bg-base: #070a12;
-      --bg-subtle: #0d121f;
-      --bg-card: rgba(15, 23, 42, 0.72);
-      --bg-card-hover: rgba(23, 33, 58, 0.85);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(255, 255, 255, 0.22);
-      --text-main: #f1f5f9;
-      --text-muted: #94a3b8;
-      --text-faint: #64748b;
-      --accent-cyan: #38bdf8;
-      --accent-emerald: #10b981;
-      --accent-purple: #a855f7;
-      --accent-rose: #f43f5e;
-      --accent-amber: #f59e0b;
+      --canvas-base: #F7F5EE;          /* Aahil Khan signature warm paper canvas */
+      --surface: #FFFFFF;              /* Pure crisp card surfaces */
+      --surface-hover: #FAFAF7;
+      --surface-card: rgba(255, 255, 255, 0.85);
+      --ink: #161616;                  /* High-contrast deep charcoal text */
+      --ink-secondary: #4a4a4a;        /* Readable paragraph text */
+      --ink-muted: #737373;            /* Meta and timestamps */
+      --border: rgba(0, 0, 0, 0.08);   /* Subtle structural borders */
+      --border-hover: rgba(0, 0, 0, 0.2);
+      --accent: #E5A800;               /* Aahil Khan warm gold/amber */
+      --accent-cyan: #0284c7;
+      --accent-emerald: #059669;
+      --accent-purple: #7c3aed;
+      --accent-rose: #e11d48;
+      --font-display: 'Space Grotesk', sans-serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
-      --transition-smooth: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03);
+      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+      --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.07), 0 4px 10px rgba(0, 0, 0, 0.03);
+      --transition-smooth: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     *, *::before, *::after {
@@ -45,42 +49,43 @@
 
     html {
       scroll-behavior: smooth;
-      background-color: var(--bg-base);
-      color: var(--text-main);
+      background-color: var(--canvas-base);
+      color: var(--ink);
       font-family: var(--font-sans);
     }
 
     body {
       min-height: 100vh;
       line-height: 1.6;
-      background: radial-gradient(circle at 50% 0%, #111a2e 0%, #070a12 70%);
+      background-color: var(--canvas-base);
+      color: var(--ink);
       overflow-x: hidden;
       position: relative;
     }
 
     /* Selection */
     ::selection {
-      background: rgba(56, 189, 248, 0.3);
-      color: #38bdf8;
+      background: #fde047;
+      color: #161616;
     }
 
-    /* Custom Scrollbar */
+    /* Scrollbar */
     ::-webkit-scrollbar {
       width: 7px;
     }
     ::-webkit-scrollbar-track {
-      background: #070a12;
+      background: var(--canvas-base);
     }
     ::-webkit-scrollbar-thumb {
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(0, 0, 0, 0.18);
       border-radius: 999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: rgba(56, 189, 248, 0.5);
+      background: rgba(0, 0, 0, 0.35);
     }
 
     /* ==========================================================================
-       CANVAS FLUID RAINBOW (Aaabadcode / Toukoum iridescent mouse trail)
+       CANVAS RAINBOW FLUID (Aaabadcode iridescent watercolor trail on light canvas)
        ========================================================================== */
     #fluid-canvas {
       position: fixed;
@@ -90,45 +95,42 @@
       height: 100vh;
       pointer-events: none;
       z-index: 1;
-      opacity: 0.88;
-      filter: blur(32px) saturate(2);
-      mix-blend-mode: screen;
+      opacity: 0.65;
+      filter: blur(28px) saturate(1.8);
+      mix-blend-mode: multiply;
     }
 
-    /* Custom Magnetic Cursor */
+    /* Custom Cursor */
     .custom-cursor {
       position: fixed;
       width: 8px;
       height: 8px;
-      background: #38bdf8;
+      background: #161616;
       border-radius: 50%;
       pointer-events: none;
       z-index: 9999;
       transform: translate(-50%, -50%);
-      transition: width 0.2s, height 0.2s, background-color 0.2s, transform 0.05s ease-out;
-      box-shadow: 0 0 16px rgba(56, 189, 248, 0.8);
+      transition: width 0.15s, height 0.15s, transform 0.05s ease-out;
     }
 
     .cursor-follower {
       position: fixed;
-      width: 34px;
-      height: 34px;
-      border: 1.5px solid rgba(56, 189, 248, 0.45);
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid rgba(22, 22, 22, 0.35);
       border-radius: 50%;
       pointer-events: none;
       z-index: 9998;
       transform: translate(-50%, -50%);
-      transition: width 0.25s, height 0.25s, border-color 0.25s, transform 0.12s ease-out;
-      backdrop-filter: blur(1px);
+      transition: width 0.22s, height 0.22s, border-color 0.22s, transform 0.1s ease-out;
     }
 
-    /* Hover effect for interactive elements */
     body:has(a:hover) .cursor-follower,
     body:has(button:hover) .cursor-follower {
-      width: 52px;
-      height: 52px;
-      border-color: rgba(244, 63, 94, 0.75);
-      background: rgba(244, 63, 94, 0.08);
+      width: 48px;
+      height: 48px;
+      border-color: rgba(229, 168, 0, 0.8);
+      background: rgba(250, 204, 0, 0.1);
     }
 
     @media (pointer: coarse) {
@@ -143,29 +145,29 @@
     .app-wrapper {
       position: relative;
       z-index: 10;
-      max-width: 980px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 24px 100px;
     }
 
     /* ==========================================================================
-       TOP NAVIGATION BAR
+       STICKY FLOATING NAVBAR
        ========================================================================== */
     header.site-header {
       position: sticky;
       top: 16px;
       z-index: 100;
-      margin-bottom: 50px;
-      padding: 12px 20px;
+      margin-bottom: 40px;
+      padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       border-radius: 999px;
-      background: rgba(13, 18, 31, 0.75);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--border-subtle);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
       transition: var(--transition-smooth);
     }
 
@@ -176,109 +178,108 @@
     .brand-id {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       text-decoration: none;
-      color: var(--text-main);
+      color: var(--ink);
+      font-family: var(--font-display);
       font-weight: 700;
       font-size: 0.95rem;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
     }
 
     .brand-avatar {
-      width: 32px;
-      height: 32px;
+      width: 30px;
+      height: 30px;
       border-radius: 50%;
       object-fit: cover;
-      border: 1.5px solid rgba(56, 189, 248, 0.4);
+      border: 1.5px solid rgba(0, 0, 0, 0.1);
     }
 
     nav.nav-links {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .nav-item {
-      color: var(--text-muted);
+      color: var(--ink-secondary);
       text-decoration: none;
       font-size: 0.88rem;
       font-weight: 500;
-      padding: 6px 14px;
+      padding: 6px 13px;
       border-radius: 999px;
       transition: var(--transition-smooth);
     }
 
     .nav-item:hover {
-      color: var(--text-main);
-      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink);
+      background: rgba(0, 0, 0, 0.05);
     }
 
     .nav-btn-resume {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(56, 189, 248, 0.12);
-      color: #38bdf8;
-      border: 1px solid rgba(56, 189, 248, 0.3);
+      background: var(--ink);
+      color: #ffffff !important;
       padding: 6px 14px;
       border-radius: 999px;
       text-decoration: none;
       font-size: 0.85rem;
       font-weight: 600;
       transition: var(--transition-smooth);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
     }
 
     .nav-btn-resume:hover {
-      background: rgba(56, 189, 248, 0.22);
-      border-color: #38bdf8;
+      background: #2a2a2a;
       transform: translateY(-1px);
-      box-shadow: 0 4px 16px rgba(56, 189, 248, 0.25);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     }
 
-    /* Mobile Nav Toggle */
     .mobile-menu-btn {
       display: none;
       background: none;
       border: none;
-      color: var(--text-main);
+      color: var(--ink);
       font-size: 1.4rem;
       cursor: pointer;
     }
 
     /* ==========================================================================
-       HERO SECTION (Aahil Khan Vibe: Direct, Clean, Confident)
+       HERO SECTION (Aahil Khan Vibe)
        ========================================================================== */
     .hero-section {
-      padding: 30px 0 60px;
+      padding: 24px 0 50px;
     }
 
     .status-badges {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
+      gap: 10px;
+      margin-bottom: 20px;
     }
 
     .badge-status {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 5px 13px;
+      background: rgba(5, 150, 105, 0.1);
+      border: 1px solid rgba(5, 150, 105, 0.2);
       border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: #34d399;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #047857;
     }
 
     .status-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 10px #10b981;
+      background: #059669;
+      box-shadow: 0 0 8px #059669;
       animation: pulseGlow 2s infinite;
     }
 
@@ -291,12 +292,13 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 14px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-subtle);
+      padding: 5px 13px;
+      background: rgba(0, 0, 0, 0.04);
+      border: 1px solid var(--border);
       border-radius: 999px;
-      font-size: 0.82rem;
-      color: var(--text-muted);
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      font-weight: 500;
     }
 
     .hero-header {
@@ -304,24 +306,24 @@
       align-items: center;
       justify-content: space-between;
       gap: 32px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .hero-text h1 {
+      font-family: var(--font-display);
       font-size: clamp(2.4rem, 5vw, 3.8rem);
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: -0.04em;
       line-height: 1.1;
-      margin-bottom: 14px;
-      background: linear-gradient(135deg, #ffffff 40%, #94a3b8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+      color: var(--ink);
     }
 
     .hero-text h2 {
+      font-family: var(--font-display);
       font-size: clamp(1.15rem, 2.5vw, 1.45rem);
-      font-weight: 500;
-      color: var(--accent-cyan);
+      font-weight: 600;
+      color: var(--ink-secondary);
       letter-spacing: -0.02em;
       margin-bottom: 16px;
     }
@@ -334,28 +336,28 @@
     .hero-avatar-img {
       width: 130px;
       height: 130px;
-      border-radius: 28px;
+      border-radius: 26px;
       object-fit: cover;
-      border: 2px solid rgba(255, 255, 255, 0.15);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5);
+      border: 2px solid rgba(0, 0, 0, 0.08);
+      box-shadow: var(--shadow-lg);
       transition: var(--transition-smooth);
     }
 
     .hero-avatar-wrap:hover .hero-avatar-img {
       transform: scale(1.04) rotate(-2deg);
-      border-color: var(--accent-cyan);
+      border-color: var(--accent);
     }
 
     .hero-bio {
       font-size: 1.05rem;
-      color: var(--text-muted);
+      color: var(--ink-secondary);
       max-width: 720px;
       line-height: 1.7;
-      margin-bottom: 30px;
+      margin-bottom: 26px;
     }
 
     .hero-bio strong {
-      color: var(--text-main);
+      color: var(--ink);
       font-weight: 600;
     }
 
@@ -363,108 +365,139 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
+      margin-bottom: 20px;
     }
 
     .btn-primary {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #f1f5f9;
-      color: #070a12;
+      background: var(--ink);
+      color: #ffffff;
       padding: 10px 22px;
       border-radius: 999px;
       font-size: 0.92rem;
       font-weight: 600;
       text-decoration: none;
       transition: var(--transition-smooth);
-      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
+      box-shadow: var(--shadow-sm);
     }
 
     .btn-primary:hover {
-      background: #ffffff;
+      background: #2a2a2a;
       transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+      box-shadow: var(--shadow-md);
     }
 
     .btn-secondary {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text-main);
+      background: var(--surface);
+      color: var(--ink);
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 0.92rem;
-      font-weight: 500;
+      font-weight: 600;
       text-decoration: none;
-      border: 1px solid var(--border-subtle);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
+      cursor: pointer;
     }
 
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.1);
+      background: #fafaf7;
       border-color: var(--border-hover);
       transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
 
-    .social-icon-btn {
+    /* Competitive Programming & Social Badges Bar */
+    .competitive-profiles-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cp-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 4px;
+    }
+
+    .cp-chip {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
+      gap: 6px;
+      padding: 5px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
       text-decoration: none;
+      color: var(--ink);
+      font-size: 0.84rem;
+      font-weight: 600;
       transition: var(--transition-smooth);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
     }
 
-    .social-icon-btn:hover {
-      color: var(--text-main);
-      background: rgba(255, 255, 255, 0.12);
-      border-color: var(--border-hover);
-      transform: translateY(-2px);
+    .cp-chip:hover {
+      border-color: var(--ink);
+      transform: translateY(-1.5px);
+      box-shadow: var(--shadow-sm);
     }
 
-    .social-icon-btn svg {
-      width: 19px;
-      height: 19px;
-      fill: currentColor;
+    .cp-chip img {
+      width: 16px;
+      height: 16px;
+      object-fit: contain;
     }
 
     /* ==========================================================================
-       SECTION HEADERS (Consistent, Clean Mono Anchors)
+       SECTION HEADINGS
        ========================================================================== */
     .section-wrap {
-      margin-top: 70px;
+      margin-top: 64px;
     }
 
     .section-heading-tag {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent-cyan);
-      margin-bottom: 8px;
+      letter-spacing: 0.08em;
+      color: #92400e;
+      background: rgba(229, 168, 0, 0.14);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      font-weight: 600;
     }
 
     .section-title {
+      font-family: var(--font-display);
       font-size: 1.85rem;
       font-weight: 700;
       letter-spacing: -0.03em;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
+      color: var(--ink);
     }
 
     .section-subtitle {
-      color: var(--text-muted);
+      color: var(--ink-secondary);
       font-size: 0.95rem;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
       max-width: 650px;
     }
 
@@ -474,121 +507,116 @@
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
+      gap: 16px;
     }
 
     .skill-card {
-      background: var(--bg-card);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--border-subtle);
-      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
       padding: 22px;
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
       position: relative;
-      overflow: hidden;
     }
 
     .skill-card:hover {
-      background: var(--bg-card-hover);
       border-color: var(--border-hover);
       transform: translateY(-3px);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      box-shadow: var(--shadow-md);
     }
 
     .skill-card-header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .skill-card-icon {
-      width: 38px;
-      height: 38px;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.25rem;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-subtle);
+      font-size: 1.2rem;
+      background: rgba(0, 0, 0, 0.04);
+      border: 1px solid var(--border);
     }
 
     .skill-card h3 {
+      font-family: var(--font-display);
       font-size: 1.05rem;
       font-weight: 600;
+      color: var(--ink);
     }
 
     .skill-pills {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
 
     .skill-pill {
       font-family: var(--font-mono);
       font-size: 0.78rem;
-      padding: 5px 11px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.04);
-      color: #cbd5e1;
-      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--canvas-base);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border);
       transition: var(--transition-smooth);
     }
 
     .skill-card:hover .skill-pill {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
-      color: #fff;
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.15);
+      color: var(--ink);
     }
 
     /* ==========================================================================
-       PROJECTS SECTION ("Things Worth Opening" - Hasibul Islam Receipts & Metrics)
+       FLAGSHIP PROJECTS ("Things Worth Opening" - Hasibul Islam Receipts)
        ========================================================================== */
     .projects-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 24px;
+      gap: 22px;
     }
 
     .project-card {
-      background: var(--bg-card);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--border-subtle);
-      border-radius: 22px;
-      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      position: relative;
+      gap: 16px;
     }
 
     .project-card:hover {
-      background: var(--bg-card-hover);
-      border-color: rgba(56, 189, 248, 0.4);
-      transform: translateY(-4px);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      border-color: rgba(0, 0, 0, 0.22);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
     }
 
     .project-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
     .project-title-area h3 {
+      font-family: var(--font-display);
       font-size: 1.35rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      margin-bottom: 4px;
+      color: var(--ink);
     }
 
     .project-badge-tag {
@@ -596,9 +624,9 @@
       font-size: 0.72rem;
       padding: 3px 8px;
       border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12);
-      color: #38bdf8;
-      border: 1px solid rgba(56, 189, 248, 0.3);
+      background: rgba(2, 132, 199, 0.1);
+      color: #0369a1;
+      border: 1px solid rgba(2, 132, 199, 0.2);
     }
 
     .project-metric-pill {
@@ -608,15 +636,15 @@
       font-family: var(--font-mono);
       font-size: 0.78rem;
       font-weight: 600;
-      color: #34d399;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      color: #047857;
+      background: rgba(5, 150, 105, 0.08);
+      border: 1px solid rgba(5, 150, 105, 0.2);
       padding: 5px 12px;
       border-radius: 8px;
     }
 
     .project-desc {
-      color: var(--text-muted);
+      color: var(--ink-secondary);
       font-size: 0.95rem;
       line-height: 1.65;
     }
@@ -624,44 +652,58 @@
     .project-tech-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
     }
 
     .project-tag {
       font-family: var(--font-mono);
       font-size: 0.75rem;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 6px;
-      background: rgba(255, 255, 255, 0.05);
-      color: #94a3b8;
+      background: var(--canvas-base);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border);
     }
 
     .project-links {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       margin-top: 4px;
+      flex-wrap: wrap;
     }
 
     .proj-link {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 600;
       text-decoration: none;
-      color: var(--text-main);
-      padding: 6px 14px;
+      color: var(--ink);
+      padding: 7px 15px;
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--border-subtle);
+      background: var(--canvas-base);
+      border: 1px solid var(--border);
       transition: var(--transition-smooth);
+      cursor: pointer;
     }
 
     .proj-link:hover {
-      background: rgba(56, 189, 248, 0.15);
-      color: #38bdf8;
-      border-color: rgba(56, 189, 248, 0.4);
+      background: #ffffff;
+      border-color: var(--ink);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .proj-link.live-btn {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .proj-link.live-btn:hover {
+      background: #2a2a2a;
     }
 
     .proj-link svg {
@@ -674,51 +716,49 @@
     .secondary-projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-      margin-top: 24px;
+      gap: 16px;
+      margin-top: 22px;
     }
 
     /* ==========================================================================
-       HACKATHONS & ACHIEVEMENTS (With Interactive Certificate Modals)
+       HACKATHONS TIMELINE
        ========================================================================== */
     .hackathon-timeline {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .hack-item {
-      background: var(--bg-card);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--border-subtle);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px 24px;
+      padding: 18px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
     }
 
     .hack-item:hover {
-      background: var(--bg-card-hover);
       border-color: var(--border-hover);
       transform: translateX(4px);
+      box-shadow: var(--shadow-md);
     }
 
     .hack-info h4 {
+      font-family: var(--font-display);
       font-size: 1.05rem;
       font-weight: 600;
-      margin-bottom: 4px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      margin-bottom: 3px;
+      color: var(--ink);
     }
 
     .hack-info p {
       font-size: 0.88rem;
-      color: var(--text-muted);
+      color: var(--ink-secondary);
     }
 
     .hack-cert-btn {
@@ -726,10 +766,10 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 8px 16px;
-      background: rgba(168, 85, 247, 0.12);
-      color: #c084fc;
-      border: 1px solid rgba(168, 85, 247, 0.3);
+      padding: 7px 15px;
+      background: rgba(124, 58, 237, 0.08);
+      color: #6d28d9;
+      border: 1px solid rgba(124, 58, 237, 0.22);
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
@@ -739,60 +779,62 @@
     }
 
     .hack-cert-btn:hover {
-      background: rgba(168, 85, 247, 0.25);
-      border-color: #c084fc;
+      background: rgba(124, 58, 237, 0.16);
       transform: scale(1.03);
     }
 
     /* ==========================================================================
-       CERTIFICATIONS GRID (12 Verified Credentials)
+       CERTIFICATIONS GRID
        ========================================================================== */
     .certs-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
+      gap: 12px;
     }
 
     .cert-card {
-      background: var(--bg-card);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border-subtle);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 16px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       text-decoration: none;
-      color: var(--text-main);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
+      cursor: pointer;
     }
 
     .cert-card:hover {
-      background: var(--bg-card-hover);
-      border-color: rgba(56, 189, 248, 0.35);
+      border-color: var(--border-hover);
       transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
 
     .cert-meta h5 {
       font-size: 0.92rem;
       font-weight: 600;
       margin-bottom: 2px;
+      color: var(--ink);
     }
 
     .cert-meta span {
       font-size: 0.78rem;
-      color: var(--text-muted);
+      color: var(--ink-muted);
       font-family: var(--font-mono);
     }
 
     .cert-badge-arrow {
-      color: var(--text-faint);
+      color: var(--ink-muted);
+      font-weight: bold;
       transition: var(--transition-smooth);
     }
 
     .cert-card:hover .cert-badge-arrow {
-      color: var(--accent-cyan);
+      color: var(--ink);
       transform: translate(2px, -2px);
     }
 
@@ -800,27 +842,29 @@
        EDUCATION
        ========================================================================== */
     .edu-card {
-      background: var(--bg-card);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--border-subtle);
-      border-radius: 18px;
-      padding: 24px;
-      margin-bottom: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 12px;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 20px;
+      gap: 16px;
       flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
     }
 
     .edu-card h4 {
+      font-family: var(--font-display);
       font-size: 1.15rem;
       font-weight: 700;
       margin-bottom: 4px;
+      color: var(--ink);
     }
 
     .edu-card .inst {
-      color: var(--accent-cyan);
+      color: #0369a1;
       font-size: 0.95rem;
       font-weight: 500;
       margin-bottom: 6px;
@@ -829,27 +873,28 @@
     .edu-score {
       font-family: var(--font-mono);
       font-size: 0.85rem;
-      color: #34d399;
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.25);
-      padding: 4px 10px;
+      color: #047857;
+      background: rgba(5, 150, 105, 0.08);
+      border: 1px solid rgba(5, 150, 105, 0.2);
+      padding: 3px 9px;
       border-radius: 6px;
       display: inline-block;
+      font-weight: 600;
     }
 
     .edu-duration {
       font-family: var(--font-mono);
       font-size: 0.85rem;
-      color: var(--text-muted);
+      color: var(--ink-muted);
     }
 
     /* ==========================================================================
        FOOTER & QUICK CONTACT
        ========================================================================== */
     footer.site-footer {
-      margin-top: 90px;
+      margin-top: 80px;
       padding-top: 40px;
-      border-top: 1px solid var(--border-subtle);
+      border-top: 1px solid var(--border);
       text-align: center;
     }
 
@@ -857,34 +902,39 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       margin-bottom: 40px;
     }
 
     .footer-connect h2 {
+      font-family: var(--font-display);
       font-size: 2rem;
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: -0.03em;
+      color: var(--ink);
     }
 
     .email-copy-pill {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-subtle);
+      background: var(--surface);
+      border: 1px solid var(--border);
       padding: 10px 22px;
       border-radius: 999px;
       font-family: var(--font-mono);
       font-size: 0.95rem;
-      color: #38bdf8;
+      color: var(--ink);
+      font-weight: 600;
       cursor: pointer;
+      box-shadow: var(--shadow-sm);
       transition: var(--transition-smooth);
     }
 
     .email-copy-pill:hover {
-      background: rgba(56, 189, 248, 0.12);
-      border-color: rgba(56, 189, 248, 0.4);
+      border-color: var(--ink);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
 
     .copy-toast {
@@ -892,17 +942,17 @@
       bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(50px);
-      background: #10b981;
-      color: #070a12;
+      background: #161616;
+      color: #ffffff;
       font-weight: 600;
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 0.9rem;
       opacity: 0;
       pointer-events: none;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       z-index: 10000;
-      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
     }
 
     .copy-toast.show {
@@ -912,17 +962,17 @@
 
     .footer-bottom {
       font-size: 0.85rem;
-      color: var(--text-faint);
+      color: var(--ink-muted);
     }
 
     /* ==========================================================================
-       CERTIFICATE PREVIEW MODAL
+       PDF PREVIEW MODAL (View Resume & Certificates without page leaving)
        ========================================================================== */
     .cert-modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(3, 7, 18, 0.85);
-      backdrop-filter: blur(12px);
+      background: rgba(22, 22, 22, 0.7);
+      backdrop-filter: blur(8px);
       z-index: 100000;
       display: none;
       align-items: center;
@@ -935,53 +985,77 @@
     }
 
     .cert-modal-box {
-      background: #0f172a;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 20px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
       width: 100%;
-      max-width: 900px;
+      max-width: 920px;
       height: 85vh;
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
     }
 
     .cert-modal-header {
-      padding: 16px 22px;
+      padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border);
+      background: #fafaf7;
     }
 
     .cert-modal-title {
+      font-family: var(--font-display);
       font-size: 1.1rem;
       font-weight: 600;
-      color: var(--text-main);
+      color: var(--ink);
+    }
+
+    .cert-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cert-modal-open-tab {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .cert-modal-open-tab:hover {
+      color: var(--ink);
+      border-color: var(--ink);
     }
 
     .cert-modal-close {
       background: none;
       border: none;
-      color: var(--text-muted);
+      color: var(--ink-muted);
       font-size: 1.4rem;
       cursor: pointer;
-      padding: 4px 8px;
+      padding: 2px 8px;
       border-radius: 6px;
       transition: var(--transition-smooth);
     }
 
     .cert-modal-close:hover {
-      color: #fff;
-      background: rgba(255, 255, 255, 0.1);
+      color: var(--ink);
+      background: rgba(0, 0, 0, 0.06);
     }
 
     .cert-modal-body {
       flex: 1;
       width: 100%;
       height: 100%;
-      background: #0b0f19;
+      background: #f4f4f4;
     }
 
     .cert-modal-body iframe {
@@ -1012,14 +1086,15 @@
         display: flex;
         flex-direction: column;
         position: absolute;
-        top: 65px;
+        top: 60px;
         left: 0;
         right: 0;
-        background: #0d121f;
-        border: 1px solid var(--border-subtle);
-        border-radius: 20px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 18px;
         padding: 16px;
-        gap: 10px;
+        box-shadow: var(--shadow-lg);
+        gap: 8px;
       }
       .hack-item {
         flex-direction: column;
@@ -1030,7 +1105,7 @@
 </head>
 <body>
 
-  <!-- FLUID RAINBOW CANVAS (Iridescent fluid simulation reacting to mouse & click) -->
+  <!-- FLUID RAINBOW CANVAS (Aaabadcode-style watercolor pastel trail on light cream canvas) -->
   <canvas id="fluid-canvas"></canvas>
 
   <!-- MAGNETIC CURSOR -->
@@ -1040,7 +1115,7 @@
   <!-- MAIN APP CONTAINER -->
   <div class="app-wrapper">
 
-    <!-- TOP NAVIGATION (Aahil Khan Clean Floating Nav) -->
+    <!-- TOP NAVIGATION (Aahil Khan Floating Pill Navbar) -->
     <header class="site-header" id="navbar">
       <a href="#" class="brand-id">
         <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz" class="brand-avatar">
@@ -1056,13 +1131,13 @@
         <a href="#hackathons" class="nav-item">Hackathons</a>
         <a href="#certifications" class="nav-item">Certificates</a>
         <a href="#contact" class="nav-item">Contact</a>
-        <a href="Mohd_Shahnawaz_Resume.pdf" target="_blank" rel="noopener" class="nav-btn-resume">
-          Résumé PDF ↓
-        </a>
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="nav-btn-resume" style="border:none; cursor:pointer;">
+          View Résumé ↗
+        </button>
       </nav>
     </header>
 
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION (Aahil Khan Style) -->
     <section class="hero-section" id="about">
       <div class="status-badges">
         <div class="badge-status">
@@ -1091,25 +1166,39 @@
         <a href="#projects" class="btn-primary">
           Explore Projects ↓
         </a>
-        <a href="Mohd_Shahnawaz_Resume.pdf" target="_blank" rel="noopener" class="btn-secondary">
-          Download Résumé (PDF)
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-secondary">
+          View Résumé (PDF) ↗
+        </button>
+        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-secondary">
+          GitHub
         </a>
-        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-secondary">
+          LinkedIn
         </a>
-        <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </div>
+
+      <!-- COMPETITIVE PROGRAMMING & CODING PROFILES -->
+      <div class="competitive-profiles-bar">
+        <span class="cp-label">Coding Profiles:</span>
+        <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-chip" title="LeetCode Profile">
+          <span style="color:#f59e0b;">●</span> LeetCode
         </a>
-        <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="social-icon-btn" title="LeetCode">
-          <svg viewBox="0 0 24 24"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 4.818 3.551 5.98 5.98 0 0 0 3.32-.828l3.66-2.584 2.827-2.003a1.386 1.386 0 0 0 .12-1.95 1.39 1.39 0 0 0-1.951-.12l-2.827 2.004-3.66 2.583a3.22 3.22 0 0 1-1.792.446 3.195 3.195 0 0 1-2.593-1.916 3.13 3.13 0 0 1-.188-.548 2.977 2.977 0 0 1-.033-1.272 2.83 2.83 0 0 1 .65-1.134l3.855-4.127 5.405-5.787a1.38 1.38 0 0 0-.97-2.355zM17.41 7.218a1.373 1.373 0 0 0-.97.438l-4.5 4.818a1.387 1.387 0 0 0 2.019 1.884l4.5-4.818a1.375 1.375 0 0 0-.97-2.322h-.079zM20.25 14.5a1.375 1.375 0 0 0-1.375 1.375v2.75a1.375 1.375 0 0 0 2.75 0v-2.75A1.375 1.375 0 0 0 20.25 14.5z"/></svg>
+        <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="cp-chip" title="CodeChef Profile">
+          <span style="color:#854d0e;">★</span> CodeChef (@shahna_123)
+        </a>
+        <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="cp-chip" title="Codeforces Profile">
+          <span style="color:#ef4444;">▲</span> Codeforces (@Mohd_Shahnawaz)
+        </a>
+        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="cp-chip" title="GitHub Repositories">
+          <span>🐙</span> GitHub
         </a>
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS SECTION (Aahil Khan Categorized Bento Grid) -->
+    <!-- TECHNICAL SKILLS SECTION (Aahil Khan Categorized Grid) -->
     <section class="section-wrap" id="skills">
       <div class="section-heading-tag">
-        <span>//</span> Technical Arsenal
+        // Technical Arsenal
       </div>
       <h2 class="section-title">What I Build With</h2>
       <p class="section-subtitle">Categorized stacks tuned for high-throughput AI services, algorithmic efficiency, and clean architecture.</p>
@@ -1215,17 +1304,50 @@
       </div>
     </section>
 
-    <!-- FLAGSHIP PROJECTS SECTION (Hasibul Receipts & Metrics) -->
+    <!-- FLAGSHIP PROJECTS SECTION ("Things Worth Opening") -->
     <section class="section-wrap" id="projects">
       <div class="section-heading-tag">
-        <span>//</span> Production & Research
+        // Production & Research
       </div>
       <h2 class="section-title">Things Worth Opening</h2>
       <p class="section-subtitle">Real engineered systems with verified metrics, benchmarked latency, and direct code access.</p>
 
       <div class="projects-grid">
 
-        <!-- 1. AgriPulse -->
+        <!-- 1. ChronoVideo (With Live Link & GitHub Link) -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-title-area">
+              <h3>📹 ChronoVideo — Lecture RAG & Intelligence</h3>
+              <span class="project-badge-tag">RAG & Vector Search</span>
+            </div>
+            <div class="project-metric-pill">
+              ⚡ &lt;140ms Vector Recall · Unsupervised Cosine Clustering
+            </div>
+          </div>
+          <p class="project-desc">
+            Time-indexed semantic search system over multi-hour educational lectures. Transcribes media, performs unsupervised cosine clustering to partition topics into autonomous video chapters, embeds into ChromaDB for instant semantic pinpointing, and invokes Groq LLMs to produce 1-click printable notebook PDFs via PyMuPDF.
+          </p>
+          <div class="project-tech-tags">
+            <span class="project-tag">FastAPI</span>
+            <span class="project-tag">ChromaDB</span>
+            <span class="project-tag">Groq LLM</span>
+            <span class="project-tag">Cosine Clustering</span>
+            <span class="project-tag">PyMuPDF</span>
+            <span class="project-tag">Vercel & Render</span>
+          </div>
+          <div class="project-links">
+            <a href="https://chronovideo-3u7t.vercel.app" target="_blank" rel="noopener" class="proj-link live-btn">
+              🔗 Open Live Demo ↗
+            </a>
+            <a href="https://github.com/MohdShahnawaz7465/chronovideo" target="_blank" rel="noopener" class="proj-link">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub Repository
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. AgriPulse -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
@@ -1253,46 +1375,45 @@
               View Repository
             </a>
             <button onclick="openCertificateModal('certificates/Build_With_Bharat_4_Hackathon_Mohd_Shahnawaz.pdf', 'Build With Bharat 4 Hackathon Presentation')" class="proj-link">
-              📄 Hackathon Cert
+              📄 Presentation / Cert
             </button>
           </div>
         </div>
 
-        <!-- 2. ChronoVideo -->
+        <!-- 3. BrandSentinel (Promoted to Flagship Main) -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>📹 ChronoVideo — Lecture RAG & Intelligence</h3>
-              <span class="project-badge-tag">RAG & Vector Search</span>
+              <h3>🛡️ BrandSentinel — Automated Threat & Impersonation Intelligence</h3>
+              <span class="project-badge-tag">Security & Web Scraping</span>
             </div>
             <div class="project-metric-pill">
-              ⚡ &lt;140ms Vector Recall · Unsupervised Cosine Clustering
+              ⚡ Real-time Domain Scanning · Automated Impersonation Scoring
             </div>
           </div>
           <p class="project-desc">
-            Time-indexed semantic search system over multi-hour educational lectures. Transcribes media, performs unsupervised cosine clustering to partition topics into autonomous video chapters, embeds into ChromaDB for instant semantic pinpointing, and invokes Groq LLMs to produce 1-click printable notebook PDFs via PyMuPDF.
+            Full-stack brand intelligence and cybersecurity automation tool. Proactively monitors DNS registrations, public code repositories, and web indices to detect unauthorized domain squatting, trademark infringements, phishing lookalikes, and exposed developer credentials in real time.
           </p>
           <div class="project-tech-tags">
-            <span class="project-tag">FastAPI</span>
-            <span class="project-tag">ChromaDB</span>
-            <span class="project-tag">Groq LLM</span>
-            <span class="project-tag">Cosine Clustering</span>
-            <span class="project-tag">PyMuPDF</span>
-            <span class="project-tag">Vercel & Render</span>
+            <span class="project-tag">JavaScript (ES6+)</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Web Intelligence</span>
+            <span class="project-tag">Domain Monitoring</span>
+            <span class="project-tag">Security Automation</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/MohdShahnawaz7465/chronovideo" target="_blank" rel="noopener" class="proj-link">
+            <a href="https://github.com/MohdShahnawaz7465/brandsentinel" target="_blank" rel="noopener" class="proj-link">
               <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              View Repository
+              GitHub Repository
             </a>
           </div>
         </div>
 
-        <!-- 3. Sentinel AI -->
+        <!-- 4. Sentinel AI -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>🛡️ Sentinel AI — Smart Society Security System</h3>
+              <h3>🏢 Sentinel AI — Smart Society Security System</h3>
               <span class="project-badge-tag">Computer Vision</span>
             </div>
             <div class="project-metric-pill">
@@ -1312,7 +1433,7 @@
           <div class="project-links">
             <a href="https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system" target="_blank" rel="noopener" class="proj-link">
               <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              View Repository
+              GitHub Repository
             </a>
             <button onclick="openCertificateModal('certificates/HackIIITD_ESYA26_Mohd_Shahnawaz.pdf', 'IIIT Delhi Hackathon Cert')" class="proj-link">
               📄 IIIT Delhi Cert
@@ -1320,52 +1441,41 @@
           </div>
         </div>
 
-        <!-- 4. AI Attendance Assistant -->
-        <div class="project-card">
-          <div class="project-top">
-            <div class="project-title-area">
-              <h3>📋 AI Attendance Assistant</h3>
-              <span class="project-badge-tag">Automation & Vision</span>
-            </div>
-            <div class="project-metric-pill">
-              ⚡ Touchless Face Attendance · Automated CSV / Excel Log
-            </div>
-          </div>
-          <p class="project-desc">
-            Computer vision driven attendance recording platform that eliminates physical contact and manual sign-ins. Captures and verifies student faces via camera feeds with instant validation and exports clean, dated audit spreadsheets.
-          </p>
-          <div class="project-tech-tags">
-            <span class="project-tag">Python</span>
-            <span class="project-tag">OpenCV</span>
-            <span class="project-tag">Data Automation</span>
-            <span class="project-tag">Computer Vision</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/MohdShahnawaz7465/AI_Attendance_Assistant" target="_blank" rel="noopener" class="proj-link">
-              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              View Repository
-            </a>
-          </div>
-        </div>
-
       </div>
 
       <!-- Additional Shipped Work (Bento Mini Cards) -->
       <div class="secondary-projects-grid">
+        <!-- AI Attendance Assistant -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon">📋</div>
+            <div>
+              <h3>AI Attendance Assistant</h3>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #059669;">Touchless Vision</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
+            Automated face-detection system logging touchless class attendance with automated Excel & CSV timestamp synchronization.
+          </p>
+          <div style="display: flex; gap: 8px;">
+            <a href="https://github.com/MohdShahnawaz7465/AI_Attendance_Assistant" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
+          </div>
+        </div>
+
         <!-- Weather Pro Max -->
         <div class="skill-card">
           <div class="skill-card-header">
             <div class="skill-card-icon">⛅</div>
             <div>
               <h3>Weather Pro Max</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #38bdf8;">Meteorological Radar</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #0284c7;">Live Radar Maps</span>
             </div>
           </div>
-          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
-            Full-featured weather telemetry dashboard with OpenWeather integration, interactive Leaflet geo-radar maps, and analytics charts.
+          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
+            Meteorological telemetry dashboard with real-time OpenWeather feeds, interactive Leaflet geo-radar maps, and analytics charts.
           </p>
           <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/weather-pro-max" target="_blank" rel="noopener" class="proj-link">Code →</a>
+            <a href="https://github.com/MohdShahnawaz7465/weather-pro-max" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
           </div>
         </div>
 
@@ -1375,48 +1485,14 @@
             <div class="skill-card-icon">🎯</div>
             <div>
               <h3>Kaun Banega Arabpati</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #f59e0b;">C++ & Interactive Web</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #d97706;">C++ & Web Game</span>
             </div>
           </div>
-          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
-            Remake of the classic KBC-style game with dynamic question trees, timer logic, lifelines, and a companion C++ command-line edition.
+          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
+            Remake of the classic KBC quiz format with dynamic question trees, timer logic, audio lifelines, and a companion C++ CLI engine.
           </p>
           <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/kaun-banega-arabpati" target="_blank" rel="noopener" class="proj-link">Code →</a>
-          </div>
-        </div>
-
-        <!-- 100 Days of ML -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-card-icon">📊</div>
-            <div>
-              <h3>100 Days of Machine Learning</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #34d399;">ML Research & Labs</span>
-            </div>
-          </div>
-          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
-            Daily rigorous implementation of regression, decision trees, neural network math, PCA, and unsupervised clustering from scratch.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/100-days-of-machine-learning" target="_blank" rel="noopener" class="proj-link">Notebooks →</a>
-          </div>
-        </div>
-
-        <!-- BrandSentinel -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-card-icon">🛡️</div>
-            <div>
-              <h3>BrandSentinel</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #ec4899;">Security & Web Monitoring</span>
-            </div>
-          </div>
-          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
-            Automated monitoring platform scanning domains and public repositories for brand impersonation and credential leaks.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/brandsentinel" target="_blank" rel="noopener" class="proj-link">Code →</a>
+            <a href="https://github.com/MohdShahnawaz7465/kaun-banega-arabpati" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
           </div>
         </div>
       </div>
@@ -1425,7 +1501,7 @@
     <!-- HACKATHONS & COMPETITIONS -->
     <section class="section-wrap" id="hackathons">
       <div class="section-heading-tag">
-        <span>//</span> Competitive Proof
+        // Competitive Proof
       </div>
       <h2 class="section-title">Hackathons & Sprints</h2>
       <p class="section-subtitle">Real-world prototype builds under tight deadlines at top engineering institutions.</p>
@@ -1434,7 +1510,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>🏆 HackIIITD — ESYA'26 <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· IIIT Delhi</span></h4>
+            <h4>🏆 HackIIITD — ESYA'26 <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· IIIT Delhi</span></h4>
             <p>Built and pitched edge vision security solutions with high-precision face recognition and zero cloud dependence.</p>
           </div>
           <button onclick="openCertificateModal('certificates/HackIIITD_ESYA26_Mohd_Shahnawaz.pdf', 'HackIIITD ESYA 26 — IIIT Delhi')" class="hack-cert-btn">
@@ -1444,7 +1520,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>🌾 Build With Bharat 4 Hackathon <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· National Hackathon</span></h4>
+            <h4>🌾 Build With Bharat 4 Hackathon <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· National Hackathon</span></h4>
             <p>Designed and presented AgriPulse AI & IoT diagnostics architecture for Indian rural agriculture.</p>
           </div>
           <button onclick="openCertificateModal('certificates/Build_With_Bharat_4_Hackathon_Mohd_Shahnawaz.pdf', 'Build With Bharat 4 Hackathon Certificate')" class="hack-cert-btn">
@@ -1454,7 +1530,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>💡 TVS Credit EPIC 8 Challenge <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· TVS Credit</span></h4>
+            <h4>💡 TVS Credit EPIC 8 Challenge <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· TVS Credit</span></h4>
             <p>Developed algorithmic solutions for financial risk assessment and fintech process automation.</p>
           </div>
           <button onclick="openCertificateModal('certificates/TVS_Credit_EPIC_8_Mohd_Shahnawaz.pdf', 'TVS Credit EPIC 8 Certificate')" class="hack-cert-btn">
@@ -1464,7 +1540,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>🚀 Vibeathon 2026 <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· Galgotias University</span></h4>
+            <h4>🚀 Vibeathon 2026 <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· Galgotias University</span></h4>
             <p>Engineered full-stack responsive systems under 36-hour sprint conditions with modern API backends.</p>
           </div>
           <button onclick="openCertificateModal('certificates/Vibeathon_Galgotias_Mohd_Shahnawaz.pdf', 'Vibeathon — Galgotias University')" class="hack-cert-btn">
@@ -1474,7 +1550,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>⚙️ IDEAForge Ideathon <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· NIET</span></h4>
+            <h4>⚙️ IDEAForge Ideathon <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· NIET</span></h4>
             <p>Presented software innovation prototypes focusing on scalable architecture and user accessibility.</p>
           </div>
           <button onclick="openCertificateModal('certificates/IDEAForge_NIET_Mohd_Shahnawaz.pdf', 'IDEAForge Ideathon — NIET')" class="hack-cert-btn">
@@ -1484,7 +1560,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>🌌 Space & Beyond Ideathon <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· NSUT Delhi</span></h4>
+            <h4>🌌 Space & Beyond Ideathon <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· NSUT Delhi</span></h4>
             <p>Ideated automated sensor monitoring and telemetry systems for remote environments.</p>
           </div>
           <button onclick="openCertificateModal('certificates/Space_and_Beyond_NSUT_Ideathon_Mohd_Shahnawaz.pdf', 'Space & Beyond Ideathon — NSUT')" class="hack-cert-btn">
@@ -1494,7 +1570,7 @@
 
         <div class="hack-item">
           <div class="hack-info">
-            <h4>⚡ HackSprint — IEEE Day 2026 <span style="font-size: 0.75rem; color: #94a3b8; font-family: var(--font-mono);">· IEEE Student Branch</span></h4>
+            <h4>⚡ HackSprint — IEEE Day 2026 <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· IEEE Student Branch</span></h4>
             <p>Rapid software design and collaborative problem solving during annual IEEE celebration sprint.</p>
           </div>
           <button onclick="openCertificateModal('certificates/HackSprint_IEEE_DAY_2026_Mohd_Shahnawaz.pdf', 'HackSprint IEEE Day Certificate')" class="hack-cert-btn">
@@ -1508,13 +1584,13 @@
     <!-- VERIFIED CERTIFICATIONS -->
     <section class="section-wrap" id="certifications">
       <div class="section-heading-tag">
-        <span>//</span> Verified Credentials
+        // Verified Credentials
       </div>
       <h2 class="section-title">Certifications & Training</h2>
       <p class="section-subtitle">Click on any certificate to preview the official PDF credential directly.</p>
 
       <div class="certs-grid">
-        <div onclick="openCertificateModal('certificates/TCS_iON_Career_Edge_Mohd_Shahnawaz.pdf', 'TCS iON Career Edge — Young Professional')" class="cert-card" style="cursor: pointer;">
+        <div onclick="openCertificateModal('certificates/TCS_iON_Career_Edge_Mohd_Shahnawaz.pdf', 'TCS iON Career Edge — Young Professional')" class="cert-card">
           <div class="cert-meta">
             <h5>TCS iON Career Edge</h5>
             <span>Tata Consultancy Services (2026)</span>
@@ -1522,7 +1598,7 @@
           <span class="cert-badge-arrow">↗</span>
         </div>
 
-        <div onclick="openCertificateModal('certificates/Azure_Fundamentals_ScholarHat_Mohd_Shahnawaz.pdf', 'Azure Cloud Fundamentals — ScholarHat')" class="cert-card" style="cursor: pointer;">
+        <div onclick="openCertificateModal('certificates/Azure_Fundamentals_ScholarHat_Mohd_Shahnawaz.pdf', 'Azure Cloud Fundamentals — ScholarHat')" class="cert-card">
           <div class="cert-meta">
             <h5>Azure Fundamentals</h5>
             <span>Cloud Computing & Architecture</span>
@@ -1530,7 +1606,7 @@
           <span class="cert-badge-arrow">↗</span>
         </div>
 
-        <div onclick="openCertificateModal('certificates/FullStack_WebDev_Vodafone_Idea_Mohd_Shahnawaz.pdf', 'Full Stack Web Development — Vodafone Idea Foundation')" class="cert-card" style="cursor: pointer;">
+        <div onclick="openCertificateModal('certificates/FullStack_WebDev_Vodafone_Idea_Mohd_Shahnawaz.pdf', 'Full Stack Web Development — Vodafone Idea Foundation')" class="cert-card">
           <div class="cert-meta">
             <h5>Full-Stack Web Dev</h5>
             <span>Vodafone Idea Foundation</span>
@@ -1538,7 +1614,7 @@
           <span class="cert-badge-arrow">↗</span>
         </div>
 
-        <div onclick="openCertificateModal('certificates/AINCAT_2026_Naukri_Campus_Mohd_Shahnawaz.pdf', 'AINCAT 2026 — Naukri Campus Assessment')" class="cert-card" style="cursor: pointer;">
+        <div onclick="openCertificateModal('certificates/AINCAT_2026_Naukri_Campus_Mohd_Shahnawaz.pdf', 'AINCAT 2026 — Naukri Campus Assessment')" class="cert-card">
           <div class="cert-meta">
             <h5>AINCAT 2026 Certified</h5>
             <span>Naukri Campus Engineering Aptitude</span>
@@ -1546,7 +1622,7 @@
           <span class="cert-badge-arrow">↗</span>
         </div>
 
-        <div onclick="openCertificateModal('certificates/Adobe_University_Hackathon_Mohd_Shahnawaz.pdf', 'Adobe University Hackathon Participation')" class="cert-card" style="cursor: pointer;">
+        <div onclick="openCertificateModal('certificates/Adobe_University_Hackathon_Mohd_Shahnawaz.pdf', 'Adobe University Hackathon Participation')" class="cert-card">
           <div class="cert-meta">
             <h5>Adobe University Hackathon</h5>
             <span>Creative Software Challenge</span>
@@ -1567,7 +1643,7 @@
     <!-- EDUCATION -->
     <section class="section-wrap" id="education">
       <div class="section-heading-tag">
-        <span>//</span> Academic Foundation
+        // Academic Foundation
       </div>
       <h2 class="section-title">Education</h2>
 
@@ -1603,20 +1679,24 @@
     <footer class="site-footer" id="contact">
       <div class="footer-connect">
         <h2>Let's build something extraordinary.</h2>
-        <p style="color: var(--text-muted); max-width: 500px;">
+        <p style="color: var(--ink-secondary); max-width: 500px;">
           Currently seeking Software Engineering and Applied AI/ML internships. Have a question or project in mind? Reach out!
         </p>
 
         <div class="email-copy-pill" id="copy-email-btn" onclick="copyEmailToClipboard()">
           <span>📧 shane74570@gmail.com</span>
-          <span style="font-size: 0.8rem; opacity: 0.7;">(click to copy)</span>
+          <span style="font-size: 0.8rem; color: var(--ink-muted);">(click to copy)</span>
         </div>
 
-        <div style="display: flex; gap: 14px; margin-top: 10px;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px;">
           <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-secondary">GitHub</a>
           <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-secondary">LinkedIn</a>
           <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-secondary">LeetCode</a>
-          <a href="Mohd_Shahnawaz_Resume.pdf" target="_blank" rel="noopener" class="btn-primary">Download Résumé</a>
+          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="btn-secondary">CodeChef</a>
+          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="btn-secondary">Codeforces</a>
+          <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-primary">
+            View Résumé ↗
+          </button>
         </div>
       </div>
 
@@ -1627,15 +1707,18 @@
 
   </div>
 
-  <!-- MODAL FOR VIEWING CERTIFICATES -->
+  <!-- MODAL FOR VIEWING CERTIFICATES & RESUME -->
   <div class="cert-modal-backdrop" id="cert-modal" onclick="closeCertificateModal(event)">
     <div class="cert-modal-box">
       <div class="cert-modal-header">
-        <h3 class="cert-modal-title" id="cert-modal-title">Certificate Preview</h3>
-        <button class="cert-modal-close" onclick="closeCertificateModalDirect()">✕</button>
+        <h3 class="cert-modal-title" id="cert-modal-title">Document Preview</h3>
+        <div class="cert-modal-actions">
+          <a id="cert-modal-external" href="#" target="_blank" rel="noopener" class="cert-modal-open-tab">Open in New Tab ↗</a>
+          <button class="cert-modal-close" onclick="closeCertificateModalDirect()">✕</button>
+        </div>
       </div>
       <div class="cert-modal-body">
-        <iframe id="cert-iframe" src="" title="Certificate Preview"></iframe>
+        <iframe id="cert-iframe" src="" title="Document Preview"></iframe>
       </div>
     </div>
   </div>
@@ -1643,7 +1726,7 @@
   <!-- TOAST NOTIFICATION -->
   <div class="copy-toast" id="toast">Email copied to clipboard!</div>
 
-  <!-- JAVASCRIPT: RAINBOW FLUID SIMULATION + INTERACTION LOGIC -->
+  <!-- JAVASCRIPT: RAINBOW FLUID CANVAS (Aaabadcode-style) + INTERACTION LOGIC -->
   <script>
     /* ==========================================================================
        1. INTERACTIVE PASTEL RAINBOW FLUID CANVAS (Aaabadcode / Toukoum Style)
@@ -1662,8 +1745,6 @@
     const particles = [];
     let hue = 180;
     let lastX = null, lastY = null;
-    let isMoving = false;
-    let idleTimer = null;
 
     class FluidDrop {
       constructor(x, y, vx, vy, colorHue, size) {
@@ -1672,9 +1753,9 @@
         this.vx = vx * 0.35 + (Math.random() - 0.5) * 1.8;
         this.vy = vy * 0.35 + (Math.random() - 0.5) * 1.8;
         this.hue = colorHue;
-        this.radius = size || (28 + Math.random() * 32);
+        this.radius = size || (28 + Math.random() * 30);
         this.life = 1.0;
-        this.decay = 0.014 + Math.random() * 0.012;
+        this.decay = 0.012 + Math.random() * 0.012;
       }
       update() {
         this.x += this.vx;
@@ -1686,13 +1767,13 @@
       }
       draw(c) {
         c.save();
-        c.globalAlpha = Math.max(0, this.life * 0.55);
+        c.globalAlpha = Math.max(0, this.life * 0.5);
         c.beginPath();
         const grad = c.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.radius);
-        // Iridescent spectrum colors: Cyan -> Magenta -> Yellow -> Turquoise
-        grad.addColorStop(0, `hsla(${this.hue}, 95%, 68%, 1)`);
-        grad.addColorStop(0.45, `hsla(${(this.hue + 45) % 360}, 92%, 62%, 0.65)`);
-        grad.addColorStop(1, `hsla(${(this.hue + 90) % 360}, 85%, 55%, 0)`);
+        // Iridescent pastel rainbow colors
+        grad.addColorStop(0, `hsla(${this.hue}, 90%, 65%, 1)`);
+        grad.addColorStop(0.45, `hsla(${(this.hue + 45) % 360}, 88%, 60%, 0.65)`);
+        grad.addColorStop(1, `hsla(${(this.hue + 90) % 360}, 80%, 55%, 0)`);
         c.fillStyle = grad;
         c.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
         c.fill();
@@ -1714,7 +1795,6 @@
       }
     }
 
-    // Pointer move listener (mouse + touch)
     window.addEventListener('pointermove', (e) => {
       const x = e.clientX;
       const y = e.clientY;
@@ -1724,14 +1804,12 @@
       lastX = x;
       lastY = y;
 
-      // Update custom cursor
       cursorDot.style.left = `${x}px`;
       cursorDot.style.top = `${y}px`;
       cursorRing.style.left = `${x}px`;
       cursorRing.style.top = `${y}px`;
     });
 
-    // On click: generate vibrant expanding rainbow burst (just like Toukoum)
     window.addEventListener('pointerdown', (e) => {
       for (let i = 0; i < 20; i++) {
         const angle = (Math.PI * 2 * i) / 20;
@@ -1754,7 +1832,6 @@
       }, 150);
     });
 
-    // Animation Loop
     function renderFluid() {
       ctx.clearRect(0, 0, width, height);
       for (let i = particles.length - 1; i >= 0; i--) {
@@ -1777,15 +1854,17 @@
     const cursorRing = document.getElementById('cursor-ring');
 
     /* ==========================================================================
-       3. CERTIFICATE MODAL PREVIEW
+       3. DOCUMENT PREVIEW MODAL (Resume & Certificates)
        ========================================================================== */
     const certModal = document.getElementById('cert-modal');
     const certIframe = document.getElementById('cert-iframe');
     const certModalTitle = document.getElementById('cert-modal-title');
+    const certModalExternal = document.getElementById('cert-modal-external');
 
     function openCertificateModal(pdfUrl, title) {
-      certModalTitle.textContent = title || 'Verified Certificate Credential';
+      certModalTitle.textContent = title || 'Document Preview';
       certIframe.src = pdfUrl;
+      certModalExternal.href = pdfUrl;
       certModal.classList.add('active');
       document.body.style.overflow = 'hidden';
     }
@@ -1831,7 +1910,6 @@
       navbar.classList.toggle('mobile-open');
     });
 
-    // Close mobile nav on click
     document.querySelectorAll('.nav-item').forEach(item => {
       item.addEventListener('click', () => {
         navbar.classList.remove('mobile-open');
