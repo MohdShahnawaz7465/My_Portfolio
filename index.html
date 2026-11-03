@@ -1,44 +1,38 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="cream">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohd Shahnawaz — Full-Stack & Applied AI Engineer</title>
-  <meta name="description" content="Portfolio of Mohd Shahnawaz. B.Tech CS & IT undergraduate specializing in Applied AI, Computer Vision (YOLO11, EfficientNet), RAG pipelines (ChromaDB), and Full-Stack Engineering." />
-  <meta name="keywords" content="Mohd Shahnawaz, AI Engineer, Machine Learning, Computer Vision, YOLO11, ChromaDB, FastAPI, React, Full Stack Developer, GL Bajaj, CodeChef, Codeforces" />
+  <title>Mohd Shahnawaz — Full-Stack Developer & ML Engineer</title>
+  <meta name="description" content="CS & IT undergraduate specializing in Full-Stack Development and Applied Machine Learning (YOLO11, EfficientNet, ChromaDB, FastAPI)." />
   <link rel="icon" href="img/hero-photo.jpg" />
 
-  <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono (Aahil Khan typography) -->
+  <!-- Google Fonts: Space Grotesk & Inter (Aahil Khan Typography) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
     /* ==========================================================================
-       CSS VARIABLES — AAHIL KHAN WARM CREAM / PAPER THEME + REFINED SHADOWS
+       AAHIL KHAN SIGNATURE CREAM PALETTE & TYPOGRAPHY
        ========================================================================== */
     :root {
-      --canvas-base: #F7F5EE;          /* Aahil Khan signature warm paper canvas */
-      --surface: #FFFFFF;              /* Pure crisp card surfaces */
-      --surface-hover: #FAFAF7;
-      --surface-card: rgba(255, 255, 255, 0.85);
-      --ink: #161616;                  /* High-contrast deep charcoal text */
-      --ink-secondary: #4a4a4a;        /* Readable paragraph text */
-      --ink-muted: #737373;            /* Meta and timestamps */
-      --border: rgba(0, 0, 0, 0.08);   /* Subtle structural borders */
-      --border-hover: rgba(0, 0, 0, 0.2);
-      --accent: #E5A800;               /* Aahil Khan warm gold/amber */
-      --accent-cyan: #0284c7;
-      --accent-emerald: #059669;
-      --accent-purple: #7c3aed;
-      --accent-rose: #e11d48;
-      --font-display: 'Space Grotesk', sans-serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --canvas-base: #F7F5EE;        /* Aahil Khan iconic warm paper cream */
+      --surface: #FFFFFF;            /* Pure clean white card surfaces */
+      --surface-hover: #FCFBF7;
+      --ink: #161616;                /* Pure high-contrast charcoal text */
+      --ink-secondary: #484848;      /* Deep readable body text */
+      --ink-muted: #737373;          /* Meta, tags, captions */
+      --border: rgba(0, 0, 0, 0.08); /* Crisp subtle border */
+      --border-strong: rgba(0, 0, 0, 0.18);
+      --accent-gold: #E5A800;        /* Aahil Khan warm gold badge accent */
+      --accent-gold-bg: #FEF3C7;
+      --font-display: 'Space Grotesk', -apple-system, sans-serif;
+      --font-sans: 'Inter', -apple-system, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
-      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03);
-      --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
-      --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.07), 0 4px 10px rgba(0, 0, 0, 0.03);
-      --transition-smooth: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.03), 0 2px 8px rgba(0, 0, 0, 0.04);
+      --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.03);
+      --transition-smooth: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     *, *::before, *::after {
@@ -49,43 +43,44 @@
 
     html {
       scroll-behavior: smooth;
-      background-color: var(--canvas-base);
-      color: var(--ink);
+      background-color: #F7F5EE;
+      color: #161616;
       font-family: var(--font-sans);
     }
 
     body {
       min-height: 100vh;
-      line-height: 1.6;
-      background-color: var(--canvas-base);
-      color: var(--ink);
+      line-height: 1.65;
+      background-color: #F7F5EE;
+      /* Aahil Khan subtle engineering grid lines */
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #161616;
       overflow-x: hidden;
       position: relative;
     }
 
-    /* Selection */
     ::selection {
       background: #fde047;
       color: #161616;
     }
 
-    /* Scrollbar */
+    /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 7px;
     }
     ::-webkit-scrollbar-track {
-      background: var(--canvas-base);
+      background: #F7F5EE;
     }
     ::-webkit-scrollbar-thumb {
-      background: rgba(0, 0, 0, 0.18);
+      background: rgba(0, 0, 0, 0.2);
       border-radius: 999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: rgba(0, 0, 0, 0.35);
     }
 
     /* ==========================================================================
-       CANVAS RAINBOW FLUID (Aaabadcode iridescent watercolor trail on light canvas)
+       CANVAS FLUID RAINBOW (Aaabadcode iridescent watercolor trail)
        ========================================================================== */
     #fluid-canvas {
       position: fixed;
@@ -95,7 +90,7 @@
       height: 100vh;
       pointer-events: none;
       z-index: 1;
-      opacity: 0.65;
+      opacity: 0.6;
       filter: blur(28px) saturate(1.8);
       mix-blend-mode: multiply;
     }
@@ -117,7 +112,7 @@
       position: fixed;
       width: 32px;
       height: 32px;
-      border: 1.5px solid rgba(22, 22, 22, 0.35);
+      border: 1.5px solid rgba(22, 22, 22, 0.4);
       border-radius: 50%;
       pointer-events: none;
       z-index: 9998;
@@ -129,8 +124,8 @@
     body:has(button:hover) .cursor-follower {
       width: 48px;
       height: 48px;
-      border-color: rgba(229, 168, 0, 0.8);
-      background: rgba(250, 204, 0, 0.1);
+      border-color: #E5A800;
+      background: rgba(229, 168, 0, 0.12);
     }
 
     @media (pointer: coarse) {
@@ -145,34 +140,30 @@
     .app-wrapper {
       position: relative;
       z-index: 10;
-      max-width: 960px;
+      max-width: 920px;
       margin: 0 auto;
       padding: 0 24px 100px;
     }
 
     /* ==========================================================================
-       STICKY FLOATING NAVBAR
+       HEADER & FLOATING NAVBAR
        ========================================================================== */
     header.site-header {
       position: sticky;
       top: 16px;
       z-index: 100;
-      margin-bottom: 40px;
+      margin-bottom: 44px;
       padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
       border: 1px solid var(--border);
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
       transition: var(--transition-smooth);
-    }
-
-    header.site-header:hover {
-      border-color: var(--border-hover);
     }
 
     .brand-id {
@@ -184,7 +175,6 @@
       font-family: var(--font-display);
       font-weight: 700;
       font-size: 0.95rem;
-      letter-spacing: -0.01em;
     }
 
     .brand-avatar {
@@ -220,21 +210,21 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--ink);
+      background: #161616;
       color: #ffffff !important;
       padding: 6px 14px;
       border-radius: 999px;
       text-decoration: none;
       font-size: 0.85rem;
       font-weight: 600;
+      border: none;
+      cursor: pointer;
       transition: var(--transition-smooth);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
     }
 
     .nav-btn-resume:hover {
-      background: #2a2a2a;
+      background: #333333;
       transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     }
 
     .mobile-menu-btn {
@@ -250,115 +240,83 @@
        HERO SECTION (Aahil Khan Vibe)
        ========================================================================== */
     .hero-section {
-      padding: 24px 0 50px;
+      padding: 20px 0 44px;
     }
 
-    .status-badges {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-    }
-
-    .badge-status {
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #854d0e;
+      background: #fef3c7;
+      border: 1px solid #fde68a;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 5px 13px;
-      background: rgba(5, 150, 105, 0.1);
-      border: 1px solid rgba(5, 150, 105, 0.2);
+      gap: 6px;
+      padding: 4px 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #047857;
+      margin-bottom: 20px;
     }
 
     .status-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #059669;
-      box-shadow: 0 0 8px #059669;
-      animation: pulseGlow 2s infinite;
-    }
-
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-    }
-
-    .badge-location {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 13px;
-      background: rgba(0, 0, 0, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      font-size: 0.8rem;
-      color: var(--ink-secondary);
-      font-weight: 500;
+      background: #10b981;
+      display: inline-block;
     }
 
     .hero-header {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 32px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .hero-text h1 {
       font-family: var(--font-display);
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-size: clamp(2.6rem, 5.5vw, 4rem);
       font-weight: 700;
       letter-spacing: -0.04em;
-      line-height: 1.1;
+      line-height: 1.05;
       margin-bottom: 12px;
       color: var(--ink);
     }
 
-    .hero-text h2 {
+    .hero-subtitle {
       font-family: var(--font-display);
-      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+      font-size: clamp(1.25rem, 2.5vw, 1.55rem);
       font-weight: 600;
-      color: var(--ink-secondary);
+      color: #1f2937;
       letter-spacing: -0.02em;
       margin-bottom: 16px;
     }
 
     .hero-avatar-wrap {
-      position: relative;
       flex-shrink: 0;
     }
 
     .hero-avatar-img {
-      width: 130px;
-      height: 130px;
-      border-radius: 26px;
+      width: 128px;
+      height: 128px;
+      border-radius: 24px;
       object-fit: cover;
       border: 2px solid rgba(0, 0, 0, 0.08);
-      box-shadow: var(--shadow-lg);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
       transition: var(--transition-smooth);
     }
 
     .hero-avatar-wrap:hover .hero-avatar-img {
       transform: scale(1.04) rotate(-2deg);
-      border-color: var(--accent);
     }
 
     .hero-bio {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: var(--ink-secondary);
-      max-width: 720px;
+      max-width: 780px;
       line-height: 1.7;
       margin-bottom: 26px;
-    }
-
-    .hero-bio strong {
-      color: var(--ink);
-      font-weight: 600;
     }
 
     .hero-actions {
@@ -366,14 +324,14 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
-    .btn-primary {
+    .btn-main {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--ink);
+      background: #161616;
       color: #ffffff;
       padding: 10px 22px;
       border-radius: 999px;
@@ -381,107 +339,130 @@
       font-weight: 600;
       text-decoration: none;
       transition: var(--transition-smooth);
-      box-shadow: var(--shadow-sm);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
     }
 
-    .btn-primary:hover {
-      background: #2a2a2a;
+    .btn-main:hover {
+      background: #333;
       transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
     }
 
-    .btn-secondary {
+    .btn-outline {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--surface);
-      color: var(--ink);
+      background: #ffffff;
+      color: #161616;
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 0.92rem;
       font-weight: 600;
       text-decoration: none;
       border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-subtle);
       transition: var(--transition-smooth);
       cursor: pointer;
     }
 
-    .btn-secondary:hover {
+    .btn-outline:hover {
       background: #fafaf7;
-      border-color: var(--border-hover);
+      border-color: var(--border-strong);
       transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
     }
 
-    /* Competitive Programming & Social Badges Bar */
-    .competitive-profiles-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
+    /* ==========================================================================
+       HIGH-VISIBILITY CODING & COMPETITIVE PROFILES BAR
+       ========================================================================== */
+    .cp-profiles-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-subtle);
       margin-top: 10px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
     }
 
-    .cp-label {
+    .cp-profiles-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .cp-profiles-title {
       font-family: var(--font-mono);
       font-size: 0.78rem;
-      color: var(--ink-muted);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-right: 4px;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 600;
     }
 
-    .cp-chip {
-      display: inline-flex;
+    .cp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .cp-card {
+      display: flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 12px;
-      background: var(--surface);
+      gap: 10px;
+      padding: 10px 14px;
+      background: #F7F5EE;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 12px;
       text-decoration: none;
       color: var(--ink);
-      font-size: 0.84rem;
-      font-weight: 600;
       transition: var(--transition-smooth);
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
     }
 
-    .cp-chip:hover {
-      border-color: var(--ink);
-      transform: translateY(-1.5px);
-      box-shadow: var(--shadow-sm);
+    .cp-card:hover {
+      background: #ffffff;
+      border-color: #161616;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
 
-    .cp-chip img {
-      width: 16px;
-      height: 16px;
-      object-fit: contain;
+    .cp-card-icon {
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cp-card-info h5 {
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .cp-card-info span {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      display: block;
     }
 
     /* ==========================================================================
        SECTION HEADINGS
        ========================================================================== */
     .section-wrap {
-      margin-top: 64px;
+      margin-top: 60px;
     }
 
-    .section-heading-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .section-tag {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: #92400e;
-      background: rgba(229, 168, 0, 0.14);
+      color: #854d0e;
+      background: #fef3c7;
       padding: 3px 10px;
       border-radius: 6px;
-      margin-bottom: 10px;
+      display: inline-block;
+      margin-bottom: 8px;
       font-weight: 600;
     }
 
@@ -497,8 +478,7 @@
     .section-subtitle {
       color: var(--ink-secondary);
       font-size: 0.95rem;
-      margin-bottom: 28px;
-      max-width: 650px;
+      margin-bottom: 26px;
     }
 
     /* ==========================================================================
@@ -506,50 +486,36 @@
        ========================================================================== */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 16px;
     }
 
     .skill-card {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px;
-      box-shadow: var(--shadow-sm);
+      padding: 20px;
+      box-shadow: var(--shadow-subtle);
       transition: var(--transition-smooth);
-      position: relative;
     }
 
     .skill-card:hover {
-      border-color: var(--border-hover);
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
     }
 
     .skill-card-header {
       display: flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
 
-    .skill-card-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      background: rgba(0, 0, 0, 0.04);
-      border: 1px solid var(--border);
-    }
-
-    .skill-card h3 {
+    .skill-card-header h3 {
       font-family: var(--font-display);
       font-size: 1.05rem;
       font-weight: 600;
-      color: var(--ink);
     }
 
     .skill-pills {
@@ -563,7 +529,7 @@
       font-size: 0.78rem;
       padding: 4px 10px;
       border-radius: 6px;
-      background: var(--canvas-base);
+      background: #F7F5EE;
       color: var(--ink-secondary);
       border: 1px solid var(--border);
       transition: var(--transition-smooth);
@@ -572,34 +538,34 @@
     .skill-card:hover .skill-pill {
       background: #ffffff;
       border-color: rgba(0, 0, 0, 0.15);
-      color: var(--ink);
+      color: #161616;
     }
 
     /* ==========================================================================
-       FLAGSHIP PROJECTS ("Things Worth Opening" - Hasibul Islam Receipts)
+       PROJECTS SECTION (Things Worth Opening)
        ========================================================================== */
     .projects-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 22px;
+      gap: 20px;
     }
 
     .project-card {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-subtle);
       transition: var(--transition-smooth);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .project-card:hover {
-      border-color: rgba(0, 0, 0, 0.22);
+      border-color: var(--border-strong);
       transform: translateY(-3px);
-      box-shadow: var(--shadow-lg);
+      box-shadow: var(--shadow-hover);
     }
 
     .project-top {
@@ -619,16 +585,6 @@
       color: var(--ink);
     }
 
-    .project-badge-tag {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: rgba(2, 132, 199, 0.1);
-      color: #0369a1;
-      border: 1px solid rgba(2, 132, 199, 0.2);
-    }
-
     .project-metric-pill {
       display: inline-flex;
       align-items: center;
@@ -637,10 +593,10 @@
       font-size: 0.78rem;
       font-weight: 600;
       color: #047857;
-      background: rgba(5, 150, 105, 0.08);
-      border: 1px solid rgba(5, 150, 105, 0.2);
-      padding: 5px 12px;
-      border-radius: 8px;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 10px;
+      border-radius: 6px;
     }
 
     .project-desc {
@@ -658,9 +614,9 @@
     .project-tag {
       font-family: var(--font-mono);
       font-size: 0.75rem;
-      padding: 4px 9px;
-      border-radius: 6px;
-      background: var(--canvas-base);
+      padding: 3px 8px;
+      border-radius: 5px;
+      background: #F7F5EE;
       color: var(--ink-secondary);
       border: 1px solid var(--border);
     }
@@ -681,9 +637,9 @@
       font-weight: 600;
       text-decoration: none;
       color: var(--ink);
-      padding: 7px 15px;
+      padding: 6px 14px;
       border-radius: 8px;
-      background: var(--canvas-base);
+      background: #F7F5EE;
       border: 1px solid var(--border);
       transition: var(--transition-smooth);
       cursor: pointer;
@@ -691,19 +647,18 @@
 
     .proj-link:hover {
       background: #ffffff;
-      border-color: var(--ink);
+      border-color: #161616;
       transform: translateY(-1px);
-      box-shadow: var(--shadow-sm);
     }
 
     .proj-link.live-btn {
-      background: var(--ink);
+      background: #161616;
       color: #ffffff;
-      border-color: var(--ink);
+      border-color: #161616;
     }
 
     .proj-link.live-btn:hover {
-      background: #2a2a2a;
+      background: #333333;
     }
 
     .proj-link svg {
@@ -712,12 +667,12 @@
       fill: currentColor;
     }
 
-    /* Secondary Projects Grid */
+    /* Secondary Projects */
     .secondary-projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 16px;
-      margin-top: 22px;
+      margin-top: 20px;
     }
 
     /* ==========================================================================
@@ -726,38 +681,36 @@
     .hackathon-timeline {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
     .hack-item {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 22px;
+      border-radius: 14px;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
-      box-shadow: var(--shadow-sm);
+      gap: 16px;
+      box-shadow: var(--shadow-subtle);
       transition: var(--transition-smooth);
     }
 
     .hack-item:hover {
-      border-color: var(--border-hover);
+      border-color: var(--border-strong);
       transform: translateX(4px);
-      box-shadow: var(--shadow-md);
     }
 
     .hack-info h4 {
       font-family: var(--font-display);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 600;
-      margin-bottom: 3px;
-      color: var(--ink);
+      margin-bottom: 2px;
     }
 
     .hack-info p {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--ink-secondary);
     }
 
@@ -765,22 +718,21 @@
       flex-shrink: 0;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 7px 15px;
-      background: rgba(124, 58, 237, 0.08);
+      gap: 5px;
+      padding: 6px 14px;
+      background: #f5f3ff;
       color: #6d28d9;
-      border: 1px solid rgba(124, 58, 237, 0.22);
+      border: 1px solid #ddd6fe;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
-      text-decoration: none;
       transition: var(--transition-smooth);
     }
 
     .hack-cert-btn:hover {
-      background: rgba(124, 58, 237, 0.16);
-      transform: scale(1.03);
+      background: #ede9fe;
+      transform: scale(1.02);
     }
 
     /* ==========================================================================
@@ -793,32 +745,29 @@
     }
 
     .cert-card {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 16px 18px;
+      padding: 14px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      text-decoration: none;
-      color: var(--ink);
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition-smooth);
       cursor: pointer;
+      box-shadow: var(--shadow-subtle);
+      transition: var(--transition-smooth);
     }
 
     .cert-card:hover {
-      border-color: var(--border-hover);
+      border-color: var(--border-strong);
       transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-hover);
     }
 
     .cert-meta h5 {
       font-size: 0.92rem;
       font-weight: 600;
       margin-bottom: 2px;
-      color: var(--ink);
     }
 
     .cert-meta span {
@@ -827,32 +776,21 @@
       font-family: var(--font-mono);
     }
 
-    .cert-badge-arrow {
-      color: var(--ink-muted);
-      font-weight: bold;
-      transition: var(--transition-smooth);
-    }
-
-    .cert-card:hover .cert-badge-arrow {
-      color: var(--ink);
-      transform: translate(2px, -2px);
-    }
-
     /* ==========================================================================
        EDUCATION
        ========================================================================== */
     .edu-card {
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px;
+      padding: 20px;
       margin-bottom: 12px;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 16px;
       flex-wrap: wrap;
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-subtle);
     }
 
     .edu-card h4 {
@@ -860,7 +798,6 @@
       font-size: 1.15rem;
       font-weight: 700;
       margin-bottom: 4px;
-      color: var(--ink);
     }
 
     .edu-card .inst {
@@ -874,8 +811,8 @@
       font-family: var(--font-mono);
       font-size: 0.85rem;
       color: #047857;
-      background: rgba(5, 150, 105, 0.08);
-      border: 1px solid rgba(5, 150, 105, 0.2);
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
       padding: 3px 9px;
       border-radius: 6px;
       display: inline-block;
@@ -889,10 +826,10 @@
     }
 
     /* ==========================================================================
-       FOOTER & QUICK CONTACT
+       FOOTER
        ========================================================================== */
     footer.site-footer {
-      margin-top: 80px;
+      margin-top: 70px;
       padding-top: 40px;
       border-top: 1px solid var(--border);
       text-align: center;
@@ -911,30 +848,28 @@
       font-size: 2rem;
       font-weight: 700;
       letter-spacing: -0.03em;
-      color: var(--ink);
     }
 
     .email-copy-pill {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: var(--surface);
+      background: #ffffff;
       border: 1px solid var(--border);
       padding: 10px 22px;
       border-radius: 999px;
       font-family: var(--font-mono);
       font-size: 0.95rem;
-      color: var(--ink);
+      color: #161616;
       font-weight: 600;
       cursor: pointer;
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-subtle);
       transition: var(--transition-smooth);
     }
 
     .email-copy-pill:hover {
-      border-color: var(--ink);
+      border-color: #161616;
       transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
     }
 
     .copy-toast {
@@ -952,7 +887,6 @@
       pointer-events: none;
       transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       z-index: 10000;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
     }
 
     .copy-toast.show {
@@ -966,7 +900,7 @@
     }
 
     /* ==========================================================================
-       PDF PREVIEW MODAL (View Resume & Certificates without page leaving)
+       MODAL FOR VIEWING DOCUMENTS / RESUME
        ========================================================================== */
     .cert-modal-backdrop {
       position: fixed;
@@ -994,7 +928,7 @@
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
     }
 
     .cert-modal-header {
@@ -1008,9 +942,8 @@
 
     .cert-modal-title {
       font-family: var(--font-display);
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 600;
-      color: var(--ink);
     }
 
     .cert-modal-actions {
@@ -1030,11 +963,6 @@
       background: #fff;
     }
 
-    .cert-modal-open-tab:hover {
-      color: var(--ink);
-      border-color: var(--ink);
-    }
-
     .cert-modal-close {
       background: none;
       border: none;
@@ -1042,13 +970,6 @@
       font-size: 1.4rem;
       cursor: pointer;
       padding: 2px 8px;
-      border-radius: 6px;
-      transition: var(--transition-smooth);
-    }
-
-    .cert-modal-close:hover {
-      color: var(--ink);
-      background: rgba(0, 0, 0, 0.06);
     }
 
     .cert-modal-body {
@@ -1064,9 +985,6 @@
       border: none;
     }
 
-    /* ==========================================================================
-       RESPONSIVE DESIGN
-       ========================================================================== */
     @media (max-width: 768px) {
       .hero-header {
         flex-direction: column-reverse;
@@ -1093,7 +1011,7 @@
         border: 1px solid var(--border);
         border-radius: 18px;
         padding: 16px;
-        box-shadow: var(--shadow-lg);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
         gap: 8px;
       }
       .hack-item {
@@ -1115,7 +1033,7 @@
   <!-- MAIN APP CONTAINER -->
   <div class="app-wrapper">
 
-    <!-- TOP NAVIGATION (Aahil Khan Floating Pill Navbar) -->
+    <!-- FLOATING NAVBAR -->
     <header class="site-header" id="navbar">
       <a href="#" class="brand-id">
         <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz" class="brand-avatar">
@@ -1126,80 +1044,110 @@
 
       <nav class="nav-links" id="nav-menu">
         <a href="#about" class="nav-item">About</a>
+        <a href="#profiles" class="nav-item">Profiles</a>
         <a href="#skills" class="nav-item">Skills</a>
         <a href="#projects" class="nav-item">Projects</a>
         <a href="#hackathons" class="nav-item">Hackathons</a>
         <a href="#certifications" class="nav-item">Certificates</a>
-        <a href="#contact" class="nav-item">Contact</a>
-        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="nav-btn-resume" style="border:none; cursor:pointer;">
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="nav-btn-resume">
           View Résumé ↗
         </button>
       </nav>
     </header>
 
-    <!-- HERO SECTION (Aahil Khan Style) -->
+    <!-- HERO SECTION -->
     <section class="hero-section" id="about">
-      <div class="status-badges">
-        <div class="badge-status">
-          <span class="status-dot"></span>
-          <span>Open to Software & AI/ML Internships</span>
-        </div>
-        <div class="badge-location">
-          <span>📍 Greater Noida / Bareilly, India</span>
-        </div>
+      <div class="hero-eyebrow">
+        <span class="status-dot"></span>
+        <span>Bareilly / Greater Noida, India · Open to Internships</span>
       </div>
 
       <div class="hero-header">
         <div class="hero-text">
           <h1>Mohd Shahnawaz</h1>
-          <h2>Full-Stack & Applied AI Engineer building RAG, Computer Vision & Production Systems.</h2>
+          <h2 class="hero-subtitle">Full-Stack Developer & ML Engineer</h2>
           <p class="hero-bio">
-            I am a <strong>Computer Science & IT Undergraduate</strong> at <strong>GL Bajaj Institute of Technology & Management</strong> (2024–2028). I engineer end-to-end intelligent software — combining state-of-the-art vision models (<strong>YOLO11, EfficientNet</strong>) and retrieval-augmented generation (<strong>ChromaDB, LLMs</strong>) with robust full-stack APIs and low-latency system design.
+            CS&amp;IT undergraduate with hands-on experience building desktop and web applications using Python, C++, and JavaScript. Interested in software engineering and applied machine learning, with project experience spanning computer vision, retrieval-augmented generation, backend APIs, databases, and cloud deployment. Seeking an internship to contribute to practical engineering projects and grow as a developer.
           </p>
         </div>
         <div class="hero-avatar-wrap">
-          <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz Portrait" class="hero-avatar-img" />
+          <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz" class="hero-avatar-img" />
         </div>
       </div>
 
       <div class="hero-actions">
-        <a href="#projects" class="btn-primary">
+        <a href="#projects" class="btn-main">
           Explore Projects ↓
         </a>
-        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-secondary">
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-outline">
           View Résumé (PDF) ↗
         </button>
-        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-secondary">
-          GitHub
+        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-outline">
+          GitHub ↗
         </a>
-        <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-secondary">
-          LinkedIn
+        <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-outline">
+          LinkedIn ↗
         </a>
       </div>
 
       <!-- COMPETITIVE PROGRAMMING & CODING PROFILES -->
-      <div class="competitive-profiles-bar">
-        <span class="cp-label">Coding Profiles:</span>
-        <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-chip" title="LeetCode Profile">
-          <span style="color:#f59e0b;">●</span> LeetCode
-        </a>
-        <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="cp-chip" title="CodeChef Profile">
-          <span style="color:#854d0e;">★</span> CodeChef (@shahna_123)
-        </a>
-        <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="cp-chip" title="Codeforces Profile">
-          <span style="color:#ef4444;">▲</span> Codeforces (@Mohd_Shahnawaz)
-        </a>
-        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="cp-chip" title="GitHub Repositories">
-          <span>🐙</span> GitHub
-        </a>
+      <div class="cp-profiles-box" id="profiles">
+        <div class="cp-profiles-header">
+          <span class="cp-profiles-title">⚡ Coding & Problem Solving Profiles</span>
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: #854d0e;">Active Solver</span>
+        </div>
+        <div class="cp-grid">
+          <!-- Codeforces -->
+          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #ef4444;">▲</div>
+            <div class="cp-card-info">
+              <h5>Codeforces</h5>
+              <span>@Mohd_Shahnawaz</span>
+            </div>
+          </a>
+
+          <!-- CodeChef -->
+          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #854d0e;">★</div>
+            <div class="cp-card-info">
+              <h5>CodeChef</h5>
+              <span>@shahna_123</span>
+            </div>
+          </a>
+
+          <!-- LeetCode -->
+          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #f59e0b;">●</div>
+            <div class="cp-card-info">
+              <h5>LeetCode</h5>
+              <span>@Mohd_Shahnawaz111</span>
+            </div>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #161616;">🐙</div>
+            <div class="cp-card-info">
+              <h5>GitHub</h5>
+              <span>@MohdShahnawaz7465</span>
+            </div>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #0284c7;">in</div>
+            <div class="cp-card-info">
+              <h5>LinkedIn</h5>
+              <span>Mohd Shahnawaz</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS SECTION (Aahil Khan Categorized Grid) -->
+    <!-- TECHNICAL SKILLS SECTION -->
     <section class="section-wrap" id="skills">
-      <div class="section-heading-tag">
-        // Technical Arsenal
-      </div>
+      <div class="section-tag">// Technical Arsenal</div>
       <h2 class="section-title">What I Build With</h2>
       <p class="section-subtitle">Categorized stacks tuned for high-throughput AI services, algorithmic efficiency, and clean architecture.</p>
 
@@ -1207,7 +1155,7 @@
         <!-- AI & ML -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">🧠</div>
+            <span>🧠</span>
             <h3>AI, ML & Computer Vision</h3>
           </div>
           <div class="skill-pills">
@@ -1217,7 +1165,7 @@
             <span class="skill-pill">RAG Pipelines</span>
             <span class="skill-pill">ChromaDB</span>
             <span class="skill-pill">Scikit-Learn</span>
-            <span class="skill-pill">Groq LLM API</span>
+            <span class="skill-pill">Groq LLM</span>
             <span class="skill-pill">PyMuPDF</span>
           </div>
         </div>
@@ -1225,7 +1173,7 @@
         <!-- Languages -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">⚡</div>
+            <span>⚡</span>
             <h3>Languages</h3>
           </div>
           <div class="skill-pills">
@@ -1241,7 +1189,7 @@
         <!-- Backend & Frameworks -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">🚀</div>
+            <span>🚀</span>
             <h3>Backend & Web</h3>
           </div>
           <div class="skill-pills">
@@ -1258,7 +1206,7 @@
         <!-- Databases -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">🗄️</div>
+            <span>🗄️</span>
             <h3>Databases & Storage</h3>
           </div>
           <div class="skill-pills">
@@ -1266,20 +1214,19 @@
             <span class="skill-pill">MySQL</span>
             <span class="skill-pill">SQLite</span>
             <span class="skill-pill">Chroma Vector Store</span>
-            <span class="skill-pill">Schema Design</span>
           </div>
         </div>
 
         <!-- Tools & DevOps -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">🛠️</div>
+            <span>🛠️</span>
             <h3>Tools & Deployment</h3>
           </div>
           <div class="skill-pills">
             <span class="skill-pill">Git</span>
-            <span class="skill-pill">GitHub Actions</span>
-            <span class="skill-pill">Linux / Bash</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">Linux</span>
             <span class="skill-pill">Postman</span>
             <span class="skill-pill">VS Code</span>
             <span class="skill-pill">Vercel</span>
@@ -1290,7 +1237,7 @@
         <!-- Fundamentals -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">📐</div>
+            <span>📐</span>
             <h3>Core Engineering</h3>
           </div>
           <div class="skill-pills">
@@ -1298,17 +1245,14 @@
             <span class="skill-pill">OOP Design</span>
             <span class="skill-pill">Operating Systems</span>
             <span class="skill-pill">Computer Networks</span>
-            <span class="skill-pill">System Architecture</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FLAGSHIP PROJECTS SECTION ("Things Worth Opening") -->
+    <!-- FLAGSHIP PROJECTS SECTION -->
     <section class="section-wrap" id="projects">
-      <div class="section-heading-tag">
-        // Production & Research
-      </div>
+      <div class="section-tag">// Production & Research</div>
       <h2 class="section-title">Things Worth Opening</h2>
       <p class="section-subtitle">Real engineered systems with verified metrics, benchmarked latency, and direct code access.</p>
 
@@ -1319,7 +1263,6 @@
           <div class="project-top">
             <div class="project-title-area">
               <h3>📹 ChronoVideo — Lecture RAG & Intelligence</h3>
-              <span class="project-badge-tag">RAG & Vector Search</span>
             </div>
             <div class="project-metric-pill">
               ⚡ &lt;140ms Vector Recall · Unsupervised Cosine Clustering
@@ -1352,7 +1295,6 @@
           <div class="project-top">
             <div class="project-title-area">
               <h3>🌾 AgriPulse — AI Crop Health Diagnostics</h3>
-              <span class="project-badge-tag">Flagship · AI & IoT</span>
             </div>
             <div class="project-metric-pill">
               ⚡ 94.2% EfficientNet Accuracy · Sub-second YOLO11 Pest Detection
@@ -1380,15 +1322,14 @@
           </div>
         </div>
 
-        <!-- 3. BrandSentinel (Promoted to Flagship Main) -->
+        <!-- 3. BrandSentinel (Replaced AI Attendance as Requested) -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>🛡️ BrandSentinel — Automated Threat & Impersonation Intelligence</h3>
-              <span class="project-badge-tag">Security & Web Scraping</span>
+              <h3>🛡️ BrandSentinel — Brand Protection & Threat Intelligence</h3>
             </div>
             <div class="project-metric-pill">
-              ⚡ Real-time Domain Scanning · Automated Impersonation Scoring
+              ⚡ Real-time Domain & Repo Scraping · Automated Anomaly Scoring
             </div>
           </div>
           <p class="project-desc">
@@ -1414,10 +1355,9 @@
           <div class="project-top">
             <div class="project-title-area">
               <h3>🏢 Sentinel AI — Smart Society Security System</h3>
-              <span class="project-badge-tag">Computer Vision</span>
             </div>
             <div class="project-metric-pill">
-              ⚡ 30 FPS Edge Face Verification · Zero External Cloud Latency
+              ⚡ 30 FPS Edge Face Verification · Zero Cloud Latency
             </div>
           </div>
           <p class="project-desc">
@@ -1443,29 +1383,12 @@
 
       </div>
 
-      <!-- Additional Shipped Work (Bento Mini Cards) -->
+      <!-- Additional Projects -->
       <div class="secondary-projects-grid">
-        <!-- AI Attendance Assistant -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-card-icon">📋</div>
-            <div>
-              <h3>AI Attendance Assistant</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #059669;">Touchless Vision</span>
-            </div>
-          </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Automated face-detection system logging touchless class attendance with automated Excel & CSV timestamp synchronization.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/AI_Attendance_Assistant" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
-          </div>
-        </div>
-
         <!-- Weather Pro Max -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">⛅</div>
+            <span>⛅</span>
             <div>
               <h3>Weather Pro Max</h3>
               <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #0284c7;">Live Radar Maps</span>
@@ -1482,7 +1405,7 @@
         <!-- Kaun Banega Arabpati -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <div class="skill-card-icon">🎯</div>
+            <span>🎯</span>
             <div>
               <h3>Kaun Banega Arabpati</h3>
               <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #d97706;">C++ & Web Game</span>
@@ -1500,9 +1423,7 @@
 
     <!-- HACKATHONS & COMPETITIONS -->
     <section class="section-wrap" id="hackathons">
-      <div class="section-heading-tag">
-        // Competitive Proof
-      </div>
+      <div class="section-tag">// Competitive Proof</div>
       <h2 class="section-title">Hackathons & Sprints</h2>
       <p class="section-subtitle">Real-world prototype builds under tight deadlines at top engineering institutions.</p>
 
@@ -1583,9 +1504,7 @@
 
     <!-- VERIFIED CERTIFICATIONS -->
     <section class="section-wrap" id="certifications">
-      <div class="section-heading-tag">
-        // Verified Credentials
-      </div>
+      <div class="section-tag">// Verified Credentials</div>
       <h2 class="section-title">Certifications & Training</h2>
       <p class="section-subtitle">Click on any certificate to preview the official PDF credential directly.</p>
 
@@ -1595,7 +1514,7 @@
             <h5>TCS iON Career Edge</h5>
             <span>Tata Consultancy Services (2026)</span>
           </div>
-          <span class="cert-badge-arrow">↗</span>
+          <span>↗</span>
         </div>
 
         <div onclick="openCertificateModal('certificates/Azure_Fundamentals_ScholarHat_Mohd_Shahnawaz.pdf', 'Azure Cloud Fundamentals — ScholarHat')" class="cert-card">
@@ -1603,7 +1522,7 @@
             <h5>Azure Fundamentals</h5>
             <span>Cloud Computing & Architecture</span>
           </div>
-          <span class="cert-badge-arrow">↗</span>
+          <span>↗</span>
         </div>
 
         <div onclick="openCertificateModal('certificates/FullStack_WebDev_Vodafone_Idea_Mohd_Shahnawaz.pdf', 'Full Stack Web Development — Vodafone Idea Foundation')" class="cert-card">
@@ -1611,7 +1530,7 @@
             <h5>Full-Stack Web Dev</h5>
             <span>Vodafone Idea Foundation</span>
           </div>
-          <span class="cert-badge-arrow">↗</span>
+          <span>↗</span>
         </div>
 
         <div onclick="openCertificateModal('certificates/AINCAT_2026_Naukri_Campus_Mohd_Shahnawaz.pdf', 'AINCAT 2026 — Naukri Campus Assessment')" class="cert-card">
@@ -1619,7 +1538,7 @@
             <h5>AINCAT 2026 Certified</h5>
             <span>Naukri Campus Engineering Aptitude</span>
           </div>
-          <span class="cert-badge-arrow">↗</span>
+          <span>↗</span>
         </div>
 
         <div onclick="openCertificateModal('certificates/Adobe_University_Hackathon_Mohd_Shahnawaz.pdf', 'Adobe University Hackathon Participation')" class="cert-card">
@@ -1627,7 +1546,7 @@
             <h5>Adobe University Hackathon</h5>
             <span>Creative Software Challenge</span>
           </div>
-          <span class="cert-badge-arrow">↗</span>
+          <span>↗</span>
         </div>
 
         <div class="cert-card">
@@ -1635,16 +1554,14 @@
             <h5>IEEE Student Member</h5>
             <span>Institute of Electrical and Electronics Engineers</span>
           </div>
-          <span class="cert-badge-arrow">✓</span>
+          <span>✓</span>
         </div>
       </div>
     </section>
 
     <!-- EDUCATION -->
     <section class="section-wrap" id="education">
-      <div class="section-heading-tag">
-        // Academic Foundation
-      </div>
+      <div class="section-tag">// Academic Foundation</div>
       <h2 class="section-title">Education</h2>
 
       <div class="edu-card">
@@ -1689,25 +1606,25 @@
         </div>
 
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px;">
-          <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-secondary">GitHub</a>
-          <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-secondary">LinkedIn</a>
-          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-secondary">LeetCode</a>
-          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="btn-secondary">CodeChef</a>
-          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="btn-secondary">Codeforces</a>
-          <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-primary">
+          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="btn-outline">Codeforces</a>
+          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="btn-outline">CodeChef</a>
+          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-outline">LeetCode</a>
+          <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
+          <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
+          <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-main">
             View Résumé ↗
           </button>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>Designed with ❤️ for Mohd Shahnawaz · Hosted on GitHub Pages · © 2026</p>
+        <p>Designed for Mohd Shahnawaz · Hosted on GitHub Pages · © 2026</p>
       </div>
     </footer>
 
   </div>
 
-  <!-- MODAL FOR VIEWING CERTIFICATES & RESUME -->
+  <!-- MODAL FOR VIEWING DOCUMENTS / RESUME -->
   <div class="cert-modal-backdrop" id="cert-modal" onclick="closeCertificateModal(event)">
     <div class="cert-modal-box">
       <div class="cert-modal-header">
