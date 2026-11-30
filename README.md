@@ -37,10 +37,12 @@ Welcome to the repository of my official personal portfolio! This website showca
 
 | Project | Highlights & Tech | Links |
 | :--- | :--- | :--- |
+| **🧭 Career Compass** | AI-powered career development companion built for the UnsaidTalks Hackathon (Nov 2026). Diagnoses honest skill gaps, creates adaptive roadmaps, and verifies readiness with GitHub projects. (Next.js 16, TypeScript, AI Agents). | [Live Demo](https://career-compass-puce-eta.vercel.app) · [Code](https://github.com/MohdShahnawaz7465/career-compass) |
+| **🤖 Agentic Web Scout** | Autonomous asynchronous web intelligence and scraping agent with non-blocking concurrency, strict schema validation, and structured JSON feeds. (FastAPI, AsyncIO, Pydantic v2). | [Code](https://github.com/MohdShahnawaz7465/agentic-web-scout) |
 | **📹 ChronoVideo** | Time-indexed lecture intelligence with ChromaDB vector search (`<140ms`), unsupervised cosine clustering, and 1-click printable notebook PDF generation via Groq & PyMuPDF. | [Live Demo](https://chronovideo-3u7t.vercel.app) · [Code](https://github.com/MohdShahnawaz7465/chronovideo) |
 | **🌾 AgriPulse** | Dual-modal crop diagnostics fusing real-time ESP32 edge telemetry with fine-tuned EfficientNet-B0 (94.2% accuracy) and YOLO11 pest detection. | [GitHub](https://github.com/MohdShahnawaz7465) · [Cert](https://mohdshahnawaz7465.github.io/My_Portfolio/) |
-| **🛡️ BrandSentinel** | Cybersecurity and brand intelligence automation tool monitoring DNS registrations, code repos, and web indices for trademark infringements. | [Code](https://github.com/MohdShahnawaz7465/brandsentinel) |
 | **🏢 Sentinel AI** | Residential gate security desktop application featuring 30 FPS edge face recognition (OpenCV LBPH), QR visitor passes, and SQLite audit trails. | [Code](https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system) |
+| **🛡️ BrandSentinel** | Cybersecurity and brand intelligence automation tool monitoring DNS registrations, code repos, and web indices for trademark infringements. | [Code](https://github.com/MohdShahnawaz7465/brandsentinel) |
 
 ---
 
