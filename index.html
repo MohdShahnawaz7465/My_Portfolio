@@ -1189,10 +1189,27 @@
       font-weight: 600;
       color: var(--ink-secondary);
       text-decoration: none;
-      padding: 4px 10px;
-      border-radius: 6px;
+      padding: 5px 12px;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: #fff;
+      transition: var(--transition-smooth);
+    }
+
+    .cert-modal-open-tab:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .cert-modal-download-btn {
+      background: #161616;
+      color: #ffffff !important;
+      border-color: #161616;
+    }
+
+    .cert-modal-download-btn:hover {
+      background: #333333;
+      border-color: #333333;
     }
 
     .cert-modal-close {
@@ -1281,9 +1298,9 @@
         <a href="#skills" class="nav-item">Skills</a>
         <a href="#hackathons" class="nav-item">Hackathons</a>
         <a href="#contact" class="nav-item">Contact</a>
-        <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="nav-btn-resume">
-          Résumé PDF ↓
-        </a>
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="nav-btn-resume">
+          View Résumé ↗
+        </button>
       </nav>
     </header>
 
@@ -1317,11 +1334,8 @@
         <a href="#open-source" class="btn-outline">
           Open-Source Work ↓
         </a>
-        <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="btn-outline">
-          Download Résumé (PDF) ↓
-        </a>
         <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="btn-outline">
-          Preview Résumé ↗
+          View Résumé (PDF) ↗
         </button>
       </div>
 
@@ -1997,11 +2011,8 @@
           <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
           <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
           <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-outline">LeetCode</a>
-          <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="btn-main">
-            Download Résumé (PDF) ↓
-          </a>
-          <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="btn-outline">
-            Preview Résumé ↗
+          <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="btn-main" style="border:none; cursor:pointer;">
+            View Résumé (PDF) ↗
           </button>
         </div>
       </div>
@@ -2019,7 +2030,7 @@
       <div class="cert-modal-header">
         <h3 class="cert-modal-title" id="cert-modal-title">Document Preview</h3>
         <div class="cert-modal-actions">
-          <a id="cert-modal-download" href="#" download class="cert-modal-open-tab">Download ↓</a>
+          <a id="cert-modal-download" href="#" download class="cert-modal-open-tab cert-modal-download-btn">Download PDF ↓</a>
           <a id="cert-modal-external" href="#" target="_blank" rel="noopener" class="cert-modal-open-tab">Open in New Tab ↗</a>
           <button class="cert-modal-close" onclick="closeCertificateModalDirect()">✕</button>
         </div>
@@ -2174,6 +2185,7 @@
       certIframe.src = pdfUrl;
       certModalExternal.href = pdfUrl;
       certModalDownload.href = pdfUrl;
+      certModalDownload.setAttribute('download', pdfUrl.split('/').pop() || 'document.pdf');
       certModal.classList.add('active');
       document.body.style.overflow = 'hidden';
     }
