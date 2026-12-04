@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohd Shahnawaz — Full-Stack Web Developer | React, Next.js, FastAPI &amp; Node.js</title>
-  <meta name="description" content="Portfolio of Mohd Shahnawaz — Full-Stack Web Developer (React, Next.js, TypeScript, Python FastAPI, Node.js), Applied AI / RAG Systems builder, and Open-Source Contributor (Databricks Labs, Bolna AI, Quay Labs)." />
-  <meta property="og:title" content="Mohd Shahnawaz — Full-Stack Web Developer" />
-  <meta property="og:description" content="React, Next.js, TypeScript, Python (FastAPI) &amp; Node.js | Applied AI / RAG Systems &amp; Open-Source Contributor." />
+  <title>Mohd Shahnawaz — Full-Stack Developer &amp; ML Engineer</title>
+  <meta name="description" content="Mohd Shahnawaz — Full-Stack Software Developer &amp; Machine Learning Engineer building scalable web platforms (React, Next.js, TypeScript, Node.js, FastAPI), Computer Vision, RAG/Agentic AI, and Databricks Labs (dqx) open-source contributor." />
+  <meta property="og:title" content="Mohd Shahnawaz — Full-Stack Developer &amp; ML Engineer" />
+  <meta property="og:description" content="Building Modern Web Apps &amp; Applied AI Systems | Open-Source Contributor at Databricks Labs (dqx)." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="img/hero-photo.jpg" />
 
@@ -178,6 +178,8 @@
       font-family: var(--font-display);
       font-weight: 700;
       font-size: 0.95rem;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand-avatar {
@@ -191,16 +193,17 @@
     nav.nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
 
     .nav-item {
       color: var(--ink-secondary);
       text-decoration: none;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 500;
-      padding: 6px 13px;
+      padding: 6px 11px;
       border-radius: 999px;
+      white-space: nowrap;
       transition: var(--transition-smooth);
     }
 
@@ -218,10 +221,12 @@
       padding: 6px 14px;
       border-radius: 999px;
       text-decoration: none;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       border: none;
       cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
       transition: var(--transition-smooth);
     }
 
@@ -1250,8 +1255,8 @@
 
       <nav class="nav-links" id="nav-menu">
         <a href="#about" class="nav-item">About</a>
-        <a href="#open-source" class="nav-item">Open Source</a>
         <a href="#projects" class="nav-item">Projects</a>
+        <a href="#open-source" class="nav-item">Open Source</a>
         <a href="#skills" class="nav-item">Skills</a>
         <a href="#hackathons" class="nav-item">Hackathons</a>
         <a href="#contact" class="nav-item">Contact</a>
@@ -1265,18 +1270,18 @@
     <section class="hero-section" id="about">
       <div class="hero-eyebrow">
         <span class="status-dot"></span>
-        <span>Greater Noida (Delhi-NCR) · B.Tech CS &amp; IT (2024–2028) · CGPA: 7.9/10 · Available Immediately (On-site / Hybrid / Remote)</span>
+        <span>Greater Noida, Delhi-NCR</span>
       </div>
 
       <div class="hero-header">
         <div class="hero-text">
           <h1>Mohd Shahnawaz</h1>
-          <h2 class="hero-subtitle">Full-Stack Web Developer | React, Next.js, TypeScript, Python (FastAPI) &amp; Node.js</h2>
+          <h2 class="hero-subtitle">Full-Stack Developer &amp; ML Engineer</h2>
           <div class="hero-sub-pill">
-            <span>⚡ Applied AI / RAG Systems &amp; Open-Source Contributor</span>
+            <span>⚡ Building Modern Web Apps &amp; Applied AI Systems | Open-Source Contributor</span>
           </div>
           <p class="hero-bio">
-            B.Tech CS &amp; IT undergraduate (2024–2028, CGPA: 7.9/10) at <strong>GL Bajaj Institute of Technology and Management</strong>, building responsive frontend applications with <strong>React, Next.js, and TypeScript</strong> alongside scalable <strong>Python (FastAPI)</strong> and <strong>Node.js</strong> backend services. Experienced in Applied AI / RAG architectures and active open-source contributor — available immediately for internships (On-site / Hybrid / Remote).
+            Full-Stack Software Developer &amp; Machine Learning Engineer building scalable web platforms with React, Next.js, TypeScript, Node.js, and FastAPI. Experienced in training Computer Vision (YOLO11, EfficientNet-B0, OpenCV) and RAG/Agentic AI pipelines in Python and packaging inference behind production REST APIs. Merged open-source contributor at Databricks Labs (dqx) — ready to join immediately for Software, Full-Stack, or ML Engineering internships.
           </p>
         </div>
         <div class="hero-avatar-wrap">
@@ -1285,11 +1290,11 @@
       </div>
 
       <div class="hero-actions">
-        <a href="#open-source" class="btn-main">
-          Open-Source Work ↓
-        </a>
-        <a href="#projects" class="btn-outline">
+        <a href="#projects" class="btn-main">
           Featured Projects ↓
+        </a>
+        <a href="#open-source" class="btn-outline">
+          Open-Source Work ↓
         </a>
         <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="btn-outline">
           Download Résumé (PDF) ↓
@@ -1351,143 +1356,6 @@
             </div>
           </a>
         </div>
-      </div>
-    </section>
-
-    <!-- OPEN-SOURCE CONTRIBUTIONS SECTION -->
-    <section class="section-wrap" id="open-source">
-      <div class="section-tag">// Open-Source Engineering</div>
-      <h2 class="section-title">Open-Source Contributions</h2>
-      <p class="section-subtitle">Merged bug fixes, validation rules, unit/integration tests, and architectural design contributions across production open-source repositories.</p>
-
-      <div class="oss-grid">
-
-        <!-- Databricks Labs -->
-        <div class="oss-org-card">
-          <div class="oss-org-header">
-            <div class="oss-org-title">
-              <span>🧱</span>
-              <h3>Databricks Labs</h3>
-            </div>
-            <a href="https://github.com/databrickslabs/dqx" target="_blank" rel="noopener" class="oss-repo-pill">
-              databrickslabs/dqx ↗
-            </a>
-          </div>
-          <div class="oss-items">
-            <div class="oss-item">
-              <div class="oss-item-top">
-                <div class="oss-item-badges">
-                  <span class="oss-id-badge">PR #1761</span>
-                  <span class="oss-status-badge oss-status-merged">MERGED into main</span>
-                </div>
-                <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-link">
-                  View PR ↗
-                </a>
-              </div>
-              <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-title">
-                "fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr"
-              </a>
-              <p class="oss-item-desc">
-                Fixed ISO-8601 UTC (Z/z) parsing with PySpark integration tests &amp; timezone fixtures (closed Issue #1756, CI green across Python 3.10–3.12).
-              </p>
-            </div>
-
-            <div class="oss-item">
-              <div class="oss-item-top">
-                <div class="oss-item-badges">
-                  <span class="oss-id-badge">PR #1767</span>
-                  <span class="oss-status-badge oss-status-open">OPEN</span>
-                </div>
-                <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-link">
-                  View PR ↗
-                </a>
-              </div>
-              <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-title">
-                "[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)"
-              </a>
-              <p class="oss-item-desc">
-                Implemented ODCS minItems/maxItems array-size row validation rules with unit &amp; PySpark integration tests.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Quay Labs -->
-        <div class="oss-org-card">
-          <div class="oss-org-header">
-            <div class="oss-org-title">
-              <span>⚙️</span>
-              <h3>Quay Labs</h3>
-            </div>
-            <a href="https://github.com/quaylabshq/orka" target="_blank" rel="noopener" class="oss-repo-pill">
-              quaylabshq/orka ↗
-            </a>
-          </div>
-          <div class="oss-items">
-            <div class="oss-item">
-              <div class="oss-item-top">
-                <div class="oss-item-badges">
-                  <span class="oss-id-badge">Issue #220</span>
-                  <span class="oss-status-badge oss-status-adopted">DESIGN ADOPTED in PR #222</span>
-                </div>
-                <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-link">
-                  View Issue ↗
-                </a>
-              </div>
-              <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-title">
-                Execution Checkpoints &amp; Invariant/Decision Logs for Coding Agent Handoffs
-              </a>
-              <p class="oss-item-desc">
-                Contributed architectural design feedback for execution checkpoints and invariant/decision logs in coding agent handoffs.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bolna AI -->
-        <div class="oss-org-card">
-          <div class="oss-org-header">
-            <div class="oss-org-title">
-              <span>🎙️</span>
-              <h3>Bolna AI</h3>
-            </div>
-            <a href="https://github.com/bolna-ai/bolna" target="_blank" rel="noopener" class="oss-repo-pill">
-              bolna-ai/bolna ↗
-            </a>
-          </div>
-          <div class="oss-items">
-            <div class="oss-item">
-              <div class="oss-item-top">
-                <div class="oss-item-badges">
-                  <span class="oss-id-badge">PR #1305</span>
-                  <span class="oss-status-badge oss-status-open">OPEN</span>
-                </div>
-                <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-link">
-                  View PR ↗
-                </a>
-              </div>
-              <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-title">
-                "fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests"
-              </a>
-            </div>
-
-            <div class="oss-item">
-              <div class="oss-item-top">
-                <div class="oss-item-badges">
-                  <span class="oss-id-badge">PR #1295</span>
-                  <span class="oss-status-badge oss-status-open">OPEN</span>
-                </div>
-                <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-link">
-                  View PR ↗
-                </a>
-              </div>
-              <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-title">
-                "fix(rag): query knowledge base with latest caller turn on tool follow-ups"
-              </a>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -1674,6 +1542,143 @@
             <button onclick="openCertificateModal('certificates/HackIIITD_ESYA26_Mohd_Shahnawaz.pdf', 'IIIT Delhi Hackathon Cert')" class="proj-link">
               📄 IIIT Delhi Cert
             </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OPEN-SOURCE CONTRIBUTIONS SECTION -->
+    <section class="section-wrap" id="open-source">
+      <div class="section-tag">// Open-Source Engineering</div>
+      <h2 class="section-title">Open-Source Contributions</h2>
+      <p class="section-subtitle">Merged bug fixes, validation rules, unit/integration tests, and architectural design contributions across production open-source repositories.</p>
+
+      <div class="oss-grid">
+
+        <!-- Databricks Labs -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>🧱</span>
+              <h3>Databricks Labs</h3>
+            </div>
+            <a href="https://github.com/databrickslabs/dqx" target="_blank" rel="noopener" class="oss-repo-pill">
+              databrickslabs/dqx ↗
+            </a>
+          </div>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1761</span>
+                  <span class="oss-status-badge oss-status-merged">MERGED into main</span>
+                </div>
+                <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr"
+              </a>
+              <p class="oss-item-desc">
+                Fixed ISO-8601 UTC (Z/z) parsing with PySpark integration tests &amp; timezone fixtures (closed Issue #1756, CI green across Python 3.10–3.12).
+              </p>
+            </div>
+
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1767</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-title">
+                "[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)"
+              </a>
+              <p class="oss-item-desc">
+                Implemented ODCS minItems/maxItems array-size row validation rules with unit &amp; PySpark integration tests.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quay Labs -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>⚙️</span>
+              <h3>Quay Labs</h3>
+            </div>
+            <a href="https://github.com/quaylabshq/orka" target="_blank" rel="noopener" class="oss-repo-pill">
+              quaylabshq/orka ↗
+            </a>
+          </div>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">Issue #220</span>
+                  <span class="oss-status-badge oss-status-adopted">DESIGN ADOPTED in PR #222</span>
+                </div>
+                <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-link">
+                  View Issue ↗
+                </a>
+              </div>
+              <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-title">
+                Execution Checkpoints &amp; Invariant/Decision Logs for Coding Agent Handoffs
+              </a>
+              <p class="oss-item-desc">
+                Contributed architectural design feedback for execution checkpoints and invariant/decision logs in coding agent handoffs.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bolna AI -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>🎙️</span>
+              <h3>Bolna AI</h3>
+            </div>
+            <a href="https://github.com/bolna-ai/bolna" target="_blank" rel="noopener" class="oss-repo-pill">
+              bolna-ai/bolna ↗
+            </a>
+          </div>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1305</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests"
+              </a>
+            </div>
+
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1295</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(rag): query knowledge base with latest caller turn on tool follow-ups"
+              </a>
+            </div>
           </div>
         </div>
 
