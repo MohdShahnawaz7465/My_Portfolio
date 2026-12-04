@@ -1,13 +1,15 @@
 <div align="center">
 
-# 🌐 Mohd Shahnawaz — Personal Portfolio
+# 🌐 Mohd Shahnawaz — Portfolio
 
-**Full-Stack Developer & ML Engineer**  
-B.Tech in Computer Science & Information Technology · GL Bajaj Institute of Technology & Management
+**Full-Stack Web Developer | React, Next.js, TypeScript, Python (FastAPI) & Node.js**  
+*Applied AI / RAG Systems & Open-Source Contributor*  
+B.Tech CS & IT (2024–2028, CGPA: 7.9/10) · GL Bajaj Institute of Technology and Management, Greater Noida (Delhi-NCR)
 
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-mohdshahnawaz7465.github.io-E5A800?style=for-the-badge&logo=googlechrome&logoColor=black)](https://mohdshahnawaz7465.github.io/My_Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-MohdShahnawaz7465-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohdShahnawaz7465)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohd_Shahnawaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-shahnawaz-baa852333/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Mohd_Shahnawaz111-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Mohd_Shahnawaz111/)
 
 <br/>
 
@@ -15,86 +17,53 @@ B.Tech in Computer Science & Information Technology · GL Bajaj Institute of Tec
 
 ---
 
-## 🌟 Overview
-
-Welcome to the repository of my official personal portfolio! This website showcases my projects in **Applied AI/ML (YOLO11, EfficientNet), Retrieval-Augmented Generation (ChromaDB, Groq LLMs), Full-Stack Systems (FastAPI, React, Node.js), and Hackathon Prototypes**.
-
 ### 🔗 **Live Site:** [https://mohdshahnawaz7465.github.io/My_Portfolio/](https://mohdshahnawaz7465.github.io/My_Portfolio/)
 
 ---
 
-## ✨ Key Features & Design System
+## 🧩 Open-Source Contributions
 
-* 🎨 **Clean Paper/Cream Aesthetic:** Inspired by minimalist developer portfolios (Space Grotesk typography, high-contrast charcoal ink, and subtle engineering grid layout).
-* 🌈 **Interactive Rainbow Fluid Simulation:** Custom HTML5 Canvas physics engine generating silky, pastel iridescent watercolor trails and ripple splats on pointer movement and clicks.
-* ⚡ **Proof-of-Work & Metrics:** Project cards formatted with real latency benchmarks and performance receipts.
-* 📄 **In-Page Document Viewer:** Interactive modal for viewing verified PDF certificates and official résumé directly on the page without forced downloads.
-* 📱 **Fully Responsive:** Optimized for desktop, tablet, and mobile with touch-gesture support.
+* **Databricks Labs (`databrickslabs/dqx`)**
+  * **PR #1761 [MERGED into main]:** [`fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr`](https://github.com/databrickslabs/dqx/pull/1761) — Fixed ISO-8601 UTC (`Z/z`) parsing with PySpark integration tests & timezone fixtures (closed Issue #1756, CI green across Python 3.10–3.12).
+  * **PR #1767 [OPEN]:** [`[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)`](https://github.com/databrickslabs/dqx/pull/1767) — Implemented ODCS `minItems`/`maxItems` array-size row validation rules with unit & PySpark integration tests.
+* **Quay Labs (`quaylabshq/orka`)**
+  * **Issue #220 [DESIGN ADOPTED in PR #222]:** [Execution Checkpoints & Invariant/Decision Logs](https://github.com/quaylabshq/orka/issues/220) — Contributed architectural design feedback for execution checkpoints and invariant/decision logs in coding agent handoffs.
+* **Bolna AI (`bolna-ai/bolna`)**
+  * **PR #1305 [OPEN]:** [`fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests`](https://github.com/bolna-ai/bolna/pull/1305)
+  * **PR #1295 [OPEN]:** [`fix(rag): query knowledge base with latest caller turn on tool follow-ups`](https://github.com/bolna-ai/bolna/pull/1295)
 
 ---
 
-## 🚀 Featured Flagship Projects
+## 🚀 Featured Projects
 
 | Project | Highlights & Tech | Links |
 | :--- | :--- | :--- |
-| **🧭 Career Compass** | AI-powered career development companion built for the UnsaidTalks Hackathon (Nov 2026). Diagnoses honest skill gaps, creates adaptive roadmaps, and verifies readiness with GitHub projects. (Next.js 16, TypeScript, AI Agents). | [Live Demo](https://career-compass-puce-eta.vercel.app) · [Code](https://github.com/MohdShahnawaz7465/career-compass) |
-| **🤖 Agentic Web Scout** | Autonomous asynchronous web intelligence and scraping agent with non-blocking concurrency, strict schema validation, and structured JSON feeds. (FastAPI, AsyncIO, Pydantic v2). | [Code](https://github.com/MohdShahnawaz7465/agentic-web-scout) |
-| **📹 ChronoVideo** | Time-indexed lecture intelligence with ChromaDB vector search (`<140ms`), unsupervised cosine clustering, and 1-click printable notebook PDF generation via Groq & PyMuPDF. | [Live Demo](https://chronovideo-3u7t.vercel.app) · [Code](https://github.com/MohdShahnawaz7465/chronovideo) |
-| **🌾 AgriPulse** | Dual-modal crop diagnostics fusing real-time ESP32 edge telemetry with fine-tuned EfficientNet-B0 (94.2% accuracy) and YOLO11 pest detection. | [GitHub](https://github.com/MohdShahnawaz7465) · [Cert](https://mohdshahnawaz7465.github.io/My_Portfolio/) |
-| **🏢 Sentinel AI** | Residential gate security desktop application featuring 30 FPS edge face recognition (OpenCV LBPH), QR visitor passes, and SQLite audit trails. | [Code](https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system) |
-| **🛡️ BrandSentinel** | Cybersecurity and brand intelligence automation tool monitoring DNS registrations, code repos, and web indices for trademark infringements. | [Code](https://github.com/MohdShahnawaz7465/brandsentinel) |
+| **🧭 Compass** | 7-step responsive web app with interactive React Flow skill roadmaps, Recharts radar visualizations, live Sandpack React editor test-drives, client-side PDF parsing, typed Next.js API routes, and Zod validation. (`Next.js 16`, `React 19`, `TypeScript 5`, `Tailwind CSS 4`, `Zustand`, `React Flow`, `Recharts`, `Zod`, `Sandpack`, `unpdf`) | [Live Demo](https://career-compass-puce-eta.vercel.app/) · [GitHub](https://github.com/MohdShahnawaz7465/career-compass) · [Video Demo](https://youtu.be/ZD1f9yL1vBE) |
+| **📹 ChronoVideo** | Custom warm dark-mode responsive single-page web UI integrated with async FastAPI REST APIs, sub-second semantic timestamp deep-linking, and printable PDF exports. (`HTML5`, `CSS3`, `JavaScript`, `Python`, `FastAPI`, `ChromaDB (HNSW)`, `Gemini / Groq LLM APIs`, `Whisper`, `PyMuPDF`) | [Live Demo](https://chronovideo-3u7t.vercel.app) · [GitHub](https://github.com/MohdShahnawaz7465/chronovideo) |
+| **🤖 Agentic Web Scout** | Non-blocking REST endpoints (`POST /api/v1/agent/run`) executing multi-step ReAct crawl plans with strict Pydantic v2 validation, Pytest test suite, and multi-stage Docker packaging. (`Python`, `FastAPI`, `asyncio`, `Pydantic v2`, `httpx`, `BeautifulSoup4`, `Pytest`, `Docker`) | [GitHub](https://github.com/MohdShahnawaz7465/agentic-web-scout) |
+| **🌾 AgriPulse** | Express.js REST APIs + MongoDB persistence integrating live ESP32 sensor telemetry, weather APIs, and ML crop/pest diagnostics in a live dashboard. (`Node.js`, `Express.js`, `MongoDB`, `REST APIs`, `Python`, `EfficientNet-B0`, `YOLO11`, `ESP32`, `OpenWeather API`) | [Live Demo](https://agri-moist-soil-dashboard.vercel.app/weather-sync) · [GitHub](https://github.com/ommaurya2580-beep/AGRI-MOIST-SOIL-DASHBOARD) |
+| **🏢 Sentinel AI** | Role-based security app with QR visitor passes, OpenCV face recognition, and SQLite audit logging. (`Python`, `OpenCV (LBPH)`, `CustomTkinter`, `SQLite`, `QR Code`) | [GitHub](https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system) |
 
 ---
 
-## 💻 Social & Coding Profiles
+## 🛠️ Technical Skills
 
-* **Codeforces:** [@Mohd_Shahnawaz](https://codeforces.com/profile/Mohd_Shahnawaz)
-* **CodeChef:** [@shahna_123](https://www.codechef.com/users/shahna_123)
-* **GeeksforGeeks:** [@shane7799y](https://www.geeksforgeeks.org/profile/shane7799y)
-* **LeetCode:** [@Mohd_Shahnawaz111](https://leetcode.com/u/Mohd_Shahnawaz111/)
-* **LinkedIn:** [Mohd Shahnawaz](https://www.linkedin.com/in/mohd-shahnawaz-baa852333/)
-* **GitHub:** [@MohdShahnawaz7465](https://github.com/MohdShahnawaz7465)
-
----
-
-## 🛠️ Built With
-
-* **Markup:** Semantic HTML5
-* **Styling:** Modern Vanilla CSS3 (Custom CSS Properties, Grid, Flexbox, Glassmorphism)
-* **Interactions:** Vanilla JavaScript (ES6+)
-* **Animation & Visuals:** HTML5 Canvas API (Fluid particle dynamics & Bézier trail interpolation)
-* **Typography:** Space Grotesk & Inter (Google Fonts)
-* **Hosting:** GitHub Pages
-
----
-
-## 🏃 Local Development
-
-To run this portfolio locally on your machine:
-
-```bash
-# Clone the repository
-git clone https://github.com/MohdShahnawaz7465/My_Portfolio.git
-
-# Navigate into the project folder
-cd My_Portfolio
-
-# Open in your browser (Windows)
-start index.html
-```
-
-Or open the folder in **VS Code** and run with the **Live Server** extension.
+* **Frontend & Web:** React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Zustand, Recharts, React Flow
+* **Backend & APIs:** Python, FastAPI, asyncio, Pydantic v2, Node.js, Express.js, Flask, REST APIs, Zod
+* **Databases, Data & AI:** MongoDB, MySQL, SQLite, ChromaDB, PySpark, RAG Architectures, LLM APIs, OpenCV, YOLO11
+* **Languages & DevOps:** Python, JavaScript, TypeScript, C++, Java, Git, GitHub, Docker, Pytest, Vercel, Render
 
 ---
 
 ## 📬 Contact
 
 * **Email:** [shane74570@gmail.com](mailto:shane74570@gmail.com)
-* **Location:** Greater Noida, Uttar Pradesh, India
-* **Open to:** Software Engineering & Applied AI/ML Internships
+* **Phone:** +91-7457067665
+* **Location:** Greater Noida (Delhi-NCR)
+* **Availability:** Available immediately for Web Development, Frontend (React/Next.js), Backend (Python FastAPI / Node.js), and Full-Stack Engineering internships (On-site / Hybrid / Remote)
 
 ---
 
 <div align="center">
-  <sub>Designed & engineered by Mohd Shahnawaz · © 2026</sub>
+  <sub>Mohd Shahnawaz · © 2026</sub>
 </div>

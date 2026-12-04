@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohd Shahnawaz — Full-Stack Developer & ML Engineer</title>
-  <meta name="description" content="CS & IT undergraduate specializing in Full-Stack Development and Applied Machine Learning (YOLO11, EfficientNet, ChromaDB, FastAPI)." />
+  <title>Mohd Shahnawaz — Full-Stack Web Developer | React, Next.js, FastAPI &amp; Node.js</title>
+  <meta name="description" content="Portfolio of Mohd Shahnawaz — Full-Stack Web Developer (React, Next.js, TypeScript, Python FastAPI, Node.js), Applied AI / RAG Systems builder, and Open-Source Contributor (Databricks Labs, Bolna AI, Quay Labs)." />
+  <meta property="og:title" content="Mohd Shahnawaz — Full-Stack Web Developer" />
+  <meta property="og:description" content="React, Next.js, TypeScript, Python (FastAPI) &amp; Node.js | Applied AI / RAG Systems &amp; Open-Source Contributor." />
+  <meta property="og:type" content="website" />
   <link rel="icon" href="img/hero-photo.jpg" />
 
   <!-- Google Fonts: Space Grotesk & Inter (Aahil Khan Typography) -->
@@ -482,12 +485,18 @@
     }
 
     /* ==========================================================================
-       CATEGORIZED SKILLS (Aahil Khan Bento Style)
+       CATEGORIZED SKILLS (2x2 Balanced Bento Grid)
        ========================================================================== */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
+    }
+
+    @media (max-width: 720px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .skill-card {
@@ -590,13 +599,210 @@
       align-items: center;
       gap: 6px;
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
-      color: #047857;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
+      color: #0369a1;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
       padding: 4px 10px;
       border-radius: 6px;
+    }
+
+    /* ==========================================================================
+       OPEN-SOURCE CONTRIBUTIONS SECTION
+       ========================================================================== */
+    .oss-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .oss-org-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-subtle);
+      transition: var(--transition-smooth);
+    }
+
+    .oss-org-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .oss-org-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .oss-org-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .oss-org-title h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .oss-repo-pill {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: #F7F5EE;
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+    }
+
+    .oss-repo-pill:hover {
+      border-color: #161616;
+      color: #161616;
+    }
+
+    .oss-items {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .oss-item {
+      padding: 14px 16px;
+      background: #FAF9F5;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: var(--transition-smooth);
+    }
+
+    .oss-item:hover {
+      background: #ffffff;
+      border-color: rgba(0, 0, 0, 0.16);
+    }
+
+    .oss-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .oss-item-badges {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .oss-id-badge {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #161616;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .oss-status-badge {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .oss-status-merged {
+      background: #f3e8ff;
+      color: #6b21a8;
+      border: 1px solid #d8b4fe;
+    }
+
+    .oss-status-open {
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .oss-status-adopted {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    .oss-item-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      line-height: 1.4;
+    }
+
+    .oss-item-title:hover {
+      text-decoration: underline;
+    }
+
+    .oss-item-desc {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .oss-item-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #161616;
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      transition: var(--transition-smooth);
+    }
+
+    .oss-item-link:hover {
+      border-color: #161616;
+      background: #161616;
+      color: #ffffff;
+    }
+
+    .hero-sub-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #0369a1;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      padding: 5px 12px;
+      border-radius: 8px;
+      margin-bottom: 14px;
     }
 
     .project-desc {
@@ -1044,14 +1250,14 @@
 
       <nav class="nav-links" id="nav-menu">
         <a href="#about" class="nav-item">About</a>
-        <a href="#profiles" class="nav-item">Profiles</a>
-        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#open-source" class="nav-item">Open Source</a>
         <a href="#projects" class="nav-item">Projects</a>
+        <a href="#skills" class="nav-item">Skills</a>
         <a href="#hackathons" class="nav-item">Hackathons</a>
-        <a href="#certifications" class="nav-item">Certificates</a>
-        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="nav-btn-resume">
-          View Résumé ↗
-        </button>
+        <a href="#contact" class="nav-item">Contact</a>
+        <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="nav-btn-resume">
+          Résumé PDF ↓
+        </a>
       </nav>
     </header>
 
@@ -1059,15 +1265,18 @@
     <section class="hero-section" id="about">
       <div class="hero-eyebrow">
         <span class="status-dot"></span>
-        <span>Greater Noida, India · Open to Internships</span>
+        <span>Greater Noida (Delhi-NCR) · B.Tech CS &amp; IT (2024–2028) · CGPA: 7.9/10 · Available Immediately (On-site / Hybrid / Remote)</span>
       </div>
 
       <div class="hero-header">
         <div class="hero-text">
           <h1>Mohd Shahnawaz</h1>
-          <h2 class="hero-subtitle">Full-Stack Developer & ML Engineer</h2>
+          <h2 class="hero-subtitle">Full-Stack Web Developer | React, Next.js, TypeScript, Python (FastAPI) &amp; Node.js</h2>
+          <div class="hero-sub-pill">
+            <span>⚡ Applied AI / RAG Systems &amp; Open-Source Contributor</span>
+          </div>
           <p class="hero-bio">
-            CS&amp;IT undergraduate with hands-on experience building desktop and web applications using Python, C++, and JavaScript. Interested in software engineering and applied machine learning, with project experience spanning computer vision, retrieval-augmented generation, backend APIs, databases, and cloud deployment. Seeking an internship to contribute to practical engineering projects and grow as a developer.
+            B.Tech CS &amp; IT undergraduate (2024–2028, CGPA: 7.9/10) at <strong>GL Bajaj Institute of Technology and Management</strong>, building responsive frontend applications with <strong>React, Next.js, and TypeScript</strong> alongside scalable <strong>Python (FastAPI)</strong> and <strong>Node.js</strong> backend services. Experienced in Applied AI / RAG architectures and active open-source contributor — available immediately for internships (On-site / Hybrid / Remote).
           </p>
         </div>
         <div class="hero-avatar-wrap">
@@ -1076,60 +1285,42 @@
       </div>
 
       <div class="hero-actions">
-        <a href="#projects" class="btn-main">
-          Explore Projects ↓
+        <a href="#open-source" class="btn-main">
+          Open-Source Work ↓
         </a>
-        <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-outline">
-          View Résumé (PDF) ↗
+        <a href="#projects" class="btn-outline">
+          Featured Projects ↓
+        </a>
+        <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="btn-outline">
+          Download Résumé (PDF) ↓
+        </a>
+        <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="btn-outline">
+          Preview Résumé ↗
         </button>
-        <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-outline">
-          GitHub ↗
-        </a>
-        <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-outline">
-          LinkedIn ↗
-        </a>
       </div>
 
-      <!-- SOCIAL & CODING PROFILES -->
+      <!-- CONTACT & PROFILE LINKS -->
       <div class="cp-profiles-box" id="profiles">
         <div class="cp-profiles-header">
-          <span class="cp-profiles-title">🌐 Social &amp; Coding Profiles</span>
-          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: #854d0e;">Connect</span>
+          <span class="cp-profiles-title">🌐 Contact &amp; Developer Profiles</span>
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: #854d0e;">Available Immediately</span>
         </div>
         <div class="cp-grid">
-          <!-- Codeforces -->
-          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #ef4444;">▲</div>
+          <!-- Email -->
+          <a href="mailto:shane74570@gmail.com" class="cp-card">
+            <div class="cp-card-icon">📧</div>
             <div class="cp-card-info">
-              <h5>Codeforces</h5>
-              <span>@Mohd_Shahnawaz</span>
+              <h5>Email</h5>
+              <span>shane74570@gmail.com</span>
             </div>
           </a>
 
-          <!-- CodeChef -->
-          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #854d0e;">★</div>
+          <!-- Phone -->
+          <a href="tel:+917457067665" class="cp-card">
+            <div class="cp-card-icon">📞</div>
             <div class="cp-card-info">
-              <h5>CodeChef</h5>
-              <span>@shahna_123</span>
-            </div>
-          </a>
-
-          <!-- GeeksforGeeks -->
-          <a href="https://www.geeksforgeeks.org/profile/shane7799y" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #2f8d46; font-weight: 800; font-size: 0.82rem; font-family: var(--font-mono);">GFG</div>
-            <div class="cp-card-info">
-              <h5>GeeksforGeeks</h5>
-              <span>@shane7799y</span>
-            </div>
-          </a>
-
-          <!-- LeetCode -->
-          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #f59e0b;">●</div>
-            <div class="cp-card-info">
-              <h5>LeetCode</h5>
-              <span>@Mohd_Shahnawaz111</span>
+              <h5>Phone</h5>
+              <span>+91-7457067665</span>
             </div>
           </a>
 
@@ -1144,343 +1335,434 @@
 
           <!-- LinkedIn -->
           <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #0284c7;">in</div>
+            <div class="cp-card-icon" style="color: #0284c7; font-weight: 800;">in</div>
             <div class="cp-card-info">
               <h5>LinkedIn</h5>
               <span>Mohd Shahnawaz</span>
+            </div>
+          </a>
+
+          <!-- LeetCode -->
+          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-card">
+            <div class="cp-card-icon" style="color: #f59e0b;">●</div>
+            <div class="cp-card-info">
+              <h5>LeetCode</h5>
+              <span>@Mohd_Shahnawaz111</span>
             </div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS SECTION -->
-    <section class="section-wrap" id="skills">
-      <div class="section-tag">// Technical Arsenal</div>
-      <h2 class="section-title">What I Build With</h2>
-      <p class="section-subtitle">Categorized stacks tuned for high-throughput AI services, algorithmic efficiency, and clean architecture.</p>
+    <!-- OPEN-SOURCE CONTRIBUTIONS SECTION -->
+    <section class="section-wrap" id="open-source">
+      <div class="section-tag">// Open-Source Engineering</div>
+      <h2 class="section-title">Open-Source Contributions</h2>
+      <p class="section-subtitle">Merged bug fixes, validation rules, unit/integration tests, and architectural design contributions across production open-source repositories.</p>
 
-      <div class="skills-grid">
-        <!-- AI & ML -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>🧠</span>
-            <h3>AI, ML &amp; Computer Vision</h3>
+      <div class="oss-grid">
+
+        <!-- Databricks Labs -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>🧱</span>
+              <h3>Databricks Labs</h3>
+            </div>
+            <a href="https://github.com/databrickslabs/dqx" target="_blank" rel="noopener" class="oss-repo-pill">
+              databrickslabs/dqx ↗
+            </a>
           </div>
-          <div class="skill-pills">
-            <span class="skill-pill">AI Agents</span>
-            <span class="skill-pill">YOLO11</span>
-            <span class="skill-pill">EfficientNet-B0</span>
-            <span class="skill-pill">OpenCV (LBPH)</span>
-            <span class="skill-pill">RAG Pipelines</span>
-            <span class="skill-pill">ChromaDB</span>
-            <span class="skill-pill">Scikit-Learn</span>
-            <span class="skill-pill">Groq LLM</span>
-            <span class="skill-pill">Pydantic v2</span>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1761</span>
+                  <span class="oss-status-badge oss-status-merged">MERGED into main</span>
+                </div>
+                <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/databrickslabs/dqx/pull/1761" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr"
+              </a>
+              <p class="oss-item-desc">
+                Fixed ISO-8601 UTC (Z/z) parsing with PySpark integration tests &amp; timezone fixtures (closed Issue #1756, CI green across Python 3.10–3.12).
+              </p>
+            </div>
+
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1767</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/databrickslabs/dqx/pull/1767" target="_blank" rel="noopener" class="oss-item-title">
+                "[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)"
+              </a>
+              <p class="oss-item-desc">
+                Implemented ODCS minItems/maxItems array-size row validation rules with unit &amp; PySpark integration tests.
+              </p>
+            </div>
           </div>
         </div>
 
-        <!-- Languages -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>⚡</span>
-            <h3>Languages</h3>
+        <!-- Quay Labs -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>⚙️</span>
+              <h3>Quay Labs</h3>
+            </div>
+            <a href="https://github.com/quaylabshq/orka" target="_blank" rel="noopener" class="oss-repo-pill">
+              quaylabshq/orka ↗
+            </a>
           </div>
-          <div class="skill-pills">
-            <span class="skill-pill">Python</span>
-            <span class="skill-pill">TypeScript</span>
-            <span class="skill-pill">C++</span>
-            <span class="skill-pill">JavaScript (ES6+)</span>
-            <span class="skill-pill">Java</span>
-            <span class="skill-pill">C</span>
-            <span class="skill-pill">SQL</span>
-          </div>
-        </div>
-
-        <!-- Backend & Frameworks -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>🚀</span>
-            <h3>Backend &amp; Web</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="skill-pill">Next.js 16</span>
-            <span class="skill-pill">FastAPI</span>
-            <span class="skill-pill">AsyncIO</span>
-            <span class="skill-pill">Node.js</span>
-            <span class="skill-pill">Express.js</span>
-            <span class="skill-pill">React.js</span>
-            <span class="skill-pill">REST APIs</span>
-            <span class="skill-pill">TailwindCSS</span>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">Issue #220</span>
+                  <span class="oss-status-badge oss-status-adopted">DESIGN ADOPTED in PR #222</span>
+                </div>
+                <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-link">
+                  View Issue ↗
+                </a>
+              </div>
+              <a href="https://github.com/quaylabshq/orka/issues/220" target="_blank" rel="noopener" class="oss-item-title">
+                Execution Checkpoints &amp; Invariant/Decision Logs for Coding Agent Handoffs
+              </a>
+              <p class="oss-item-desc">
+                Contributed architectural design feedback for execution checkpoints and invariant/decision logs in coding agent handoffs.
+              </p>
+            </div>
           </div>
         </div>
 
-        <!-- Databases -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>🗄️</span>
-            <h3>Databases & Storage</h3>
+        <!-- Bolna AI -->
+        <div class="oss-org-card">
+          <div class="oss-org-header">
+            <div class="oss-org-title">
+              <span>🎙️</span>
+              <h3>Bolna AI</h3>
+            </div>
+            <a href="https://github.com/bolna-ai/bolna" target="_blank" rel="noopener" class="oss-repo-pill">
+              bolna-ai/bolna ↗
+            </a>
           </div>
-          <div class="skill-pills">
-            <span class="skill-pill">MongoDB</span>
-            <span class="skill-pill">MySQL</span>
-            <span class="skill-pill">SQLite</span>
-            <span class="skill-pill">Chroma Vector Store</span>
+          <div class="oss-items">
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1305</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/bolna-ai/bolna/pull/1305" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests"
+              </a>
+            </div>
+
+            <div class="oss-item">
+              <div class="oss-item-top">
+                <div class="oss-item-badges">
+                  <span class="oss-id-badge">PR #1295</span>
+                  <span class="oss-status-badge oss-status-open">OPEN</span>
+                </div>
+                <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-link">
+                  View PR ↗
+                </a>
+              </div>
+              <a href="https://github.com/bolna-ai/bolna/pull/1295" target="_blank" rel="noopener" class="oss-item-title">
+                "fix(rag): query knowledge base with latest caller turn on tool follow-ups"
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Tools & DevOps -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>🛠️</span>
-            <h3>Tools & Deployment</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="skill-pill">Git</span>
-            <span class="skill-pill">GitHub</span>
-            <span class="skill-pill">Linux</span>
-            <span class="skill-pill">Postman</span>
-            <span class="skill-pill">VS Code</span>
-            <span class="skill-pill">Vercel</span>
-            <span class="skill-pill">Render</span>
-          </div>
-        </div>
-
-        <!-- Fundamentals -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>📐</span>
-            <h3>Core Engineering</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="skill-pill">Data Structures & Algo</span>
-            <span class="skill-pill">OOP Design</span>
-            <span class="skill-pill">Operating Systems</span>
-            <span class="skill-pill">Computer Networks</span>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- FLAGSHIP PROJECTS SECTION -->
+    <!-- FEATURED PROJECTS SECTION -->
     <section class="section-wrap" id="projects">
-      <div class="section-tag">// Production & Research</div>
-      <h2 class="section-title">Things Worth Opening</h2>
-      <p class="section-subtitle">Real engineered systems with verified metrics, benchmarked latency, and direct code access.</p>
+      <div class="section-tag">// Full-Stack &amp; Applied AI</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Production-oriented web applications, async Python APIs, and applied AI systems with live deployments and source code.</p>
 
       <div class="projects-grid">
 
-        <!-- 1. Career Compass (November 2026 Flagship) -->
+        <!-- 1. Compass -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>🧭 Career Compass — AI Career Development &amp; Readiness Engine</h3>
+              <h3>🧭 Compass — Interactive Full-Stack Career Readiness Platform</h3>
             </div>
             <div class="project-metric-pill">
-              ⚡ UnsaidTalks Hackathon 2026 · Next.js 16 &amp; TypeScript · Adaptive Roadmaps
+              UnsaidTalks Hackathon · Nov 2026
             </div>
           </div>
           <p class="project-desc">
-            An AI-powered career development platform built for the UnsaidTalks Hackathon (November 2026). Enables engineering students to test-drive career roles, verify honest skill gaps, follow personalized adaptive AI learning roadmaps, and prove technical readiness through real-world GitHub project deliverables.
+            7-step responsive web app with interactive React Flow skill roadmaps, Recharts radar visualizations, live Sandpack React editor test-drives, client-side PDF parsing, typed Next.js API routes, and Zod validation.
           </p>
           <div class="project-tech-tags">
             <span class="project-tag">Next.js 16</span>
-            <span class="project-tag">TypeScript</span>
-            <span class="project-tag">AI Agents</span>
-            <span class="project-tag">TailwindCSS</span>
-            <span class="project-tag">Skill Verification</span>
+            <span class="project-tag">React 19</span>
+            <span class="project-tag">TypeScript 5</span>
+            <span class="project-tag">Tailwind CSS 4</span>
+            <span class="project-tag">Zustand</span>
+            <span class="project-tag">React Flow (@xyflow/react)</span>
+            <span class="project-tag">Recharts</span>
+            <span class="project-tag">Zod</span>
+            <span class="project-tag">Sandpack</span>
+            <span class="project-tag">unpdf</span>
             <span class="project-tag">Vercel</span>
           </div>
           <div class="project-links">
-            <a href="https://career-compass-puce-eta.vercel.app" target="_blank" rel="noopener" class="proj-link live-btn">
-              🔗 Open Live Demo ↗
+            <a href="https://career-compass-puce-eta.vercel.app/" target="_blank" rel="noopener" class="proj-link live-btn">
+              🔗 Live Demo ↗
             </a>
             <a href="https://github.com/MohdShahnawaz7465/career-compass" target="_blank" rel="noopener" class="proj-link">
               <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub Repository
+              GitHub
+            </a>
+            <a href="https://youtu.be/ZD1f9yL1vBE" target="_blank" rel="noopener" class="proj-link">
+              ▶ Video Demo ↗
             </a>
           </div>
         </div>
 
-        <!-- 2. Agentic Web Scout (November 2026 Flagship) -->
+        <!-- 2. ChronoVideo -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>🤖 Agentic Web Scout — Autonomous Asynchronous Intelligence Agent</h3>
+              <h3>📹 ChronoVideo — Full-Stack Time-Indexed Lecture Search Platform</h3>
             </div>
             <div class="project-metric-pill">
-              ⚡ AsyncIO Core · Pydantic v2 Schema Enforcement · Zero-Blocking Crawling
+              Full-Stack SPA + Async FastAPI
             </div>
           </div>
           <p class="project-desc">
-            Production-grade autonomous web scraping and structured intelligence agent built with FastAPI, asyncio, and Pydantic v2. Orchestrates non-blocking scraping tasks across dynamic web targets, strictly validates schema payloads, and generates structured JSON intelligence feeds with enterprise error resilience.
+            Custom warm dark-mode responsive single-page web UI integrated with async FastAPI REST APIs, sub-second semantic timestamp deep-linking, and printable PDF exports.
           </p>
           <div class="project-tech-tags">
-            <span class="project-tag">Python 3.10+</span>
+            <span class="project-tag">HTML5</span>
+            <span class="project-tag">CSS3</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Python</span>
             <span class="project-tag">FastAPI</span>
-            <span class="project-tag">AsyncIO</span>
+            <span class="project-tag">ChromaDB (HNSW)</span>
+            <span class="project-tag">Gemini / Groq LLM APIs</span>
+            <span class="project-tag">Whisper</span>
+            <span class="project-tag">PyMuPDF</span>
+            <span class="project-tag">Vercel</span>
+            <span class="project-tag">Render</span>
+          </div>
+          <div class="project-links">
+            <a href="https://chronovideo-3u7t.vercel.app" target="_blank" rel="noopener" class="proj-link live-btn">
+              🔗 Live Demo ↗
+            </a>
+            <a href="https://github.com/MohdShahnawaz7465/chronovideo" target="_blank" rel="noopener" class="proj-link">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Agentic Web Scout -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-title-area">
+              <h3>🤖 Agentic Web Scout — Asynchronous Python Backend API Engine</h3>
+            </div>
+            <div class="project-metric-pill">
+              Async Python API + Docker
+            </div>
+          </div>
+          <p class="project-desc">
+            Non-blocking REST endpoints (<code>POST /api/v1/agent/run</code>) executing multi-step ReAct crawl plans with strict Pydantic v2 validation, Pytest test suite, and multi-stage Docker packaging.
+          </p>
+          <div class="project-tech-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">FastAPI</span>
+            <span class="project-tag">asyncio</span>
             <span class="project-tag">Pydantic v2</span>
-            <span class="project-tag">AI Agents</span>
-            <span class="project-tag">Web Intelligence</span>
+            <span class="project-tag">httpx</span>
+            <span class="project-tag">BeautifulSoup4</span>
+            <span class="project-tag">Pytest</span>
+            <span class="project-tag">Docker</span>
           </div>
           <div class="project-links">
             <a href="https://github.com/MohdShahnawaz7465/agentic-web-scout" target="_blank" rel="noopener" class="proj-link">
               <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub Repository
+              GitHub
             </a>
           </div>
         </div>
 
-        <!-- 3. ChronoVideo (Flagship) -->
+        <!-- 4. AgriPulse -->
         <div class="project-card">
           <div class="project-top">
             <div class="project-title-area">
-              <h3>📹 ChronoVideo — Lecture RAG &amp; Intelligence</h3>
+              <h3>🌾 AgriPulse — Full-Stack Crop &amp; Environmental Diagnostics Dashboard</h3>
             </div>
             <div class="project-metric-pill">
-              ⚡ &lt;140ms Vector Recall · Unsupervised Cosine Clustering
+              Node.js + MongoDB + IoT &amp; ML
             </div>
           </div>
           <p class="project-desc">
-            Time-indexed semantic search system over multi-hour educational lectures. Transcribes media, performs unsupervised cosine clustering to partition topics into autonomous video chapters, embeds into ChromaDB for instant semantic pinpointing, and invokes Groq LLMs to produce 1-click printable notebook PDFs via PyMuPDF.
+            Express.js REST APIs + MongoDB persistence integrating live ESP32 sensor telemetry, weather APIs, and ML crop/pest diagnostics in a live dashboard.
           </p>
           <div class="project-tech-tags">
-            <span class="project-tag">FastAPI</span>
-            <span class="project-tag">ChromaDB</span>
-            <span class="project-tag">Groq LLM</span>
-            <span class="project-tag">Cosine Clustering</span>
-            <span class="project-tag">PyMuPDF</span>
-            <span class="project-tag">Vercel &amp; Render</span>
-          </div>
-          <div class="project-links">
-            <a href="https://chronovideo-3u7t.vercel.app" target="_blank" rel="noopener" class="proj-link live-btn">
-              🔗 Open Live Demo ↗
-            </a>
-            <a href="https://github.com/MohdShahnawaz7465/chronovideo" target="_blank" rel="noopener" class="proj-link">
-              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub Repository
-            </a>
-          </div>
-        </div>
-
-        <!-- 4. AgriPulse (Flagship) -->
-        <div class="project-card">
-          <div class="project-top">
-            <div class="project-title-area">
-              <h3>🌾 AgriPulse — AI Crop Health Diagnostics &amp; IoT</h3>
-            </div>
-            <div class="project-metric-pill">
-              ⚡ 94.2% EfficientNet Accuracy · Sub-second YOLO11 Pest Detection
-            </div>
-          </div>
-          <p class="project-desc">
-            Dual-modal precision agriculture platform fusing real-time ESP32 edge sensor telemetry (soil moisture, pH, atmospheric temperature) with deep learning. Runs fine-tuned EfficientNet-B0 for plant disease classification alongside a real-time YOLO11 model for pest localization and treatment recommendation.
-          </p>
-          <div class="project-tech-tags">
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Express.js</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">REST APIs</span>
             <span class="project-tag">Python</span>
             <span class="project-tag">EfficientNet-B0</span>
             <span class="project-tag">YOLO11</span>
-            <span class="project-tag">ESP32 IoT</span>
-            <span class="project-tag">Node.js</span>
-            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">ESP32</span>
+            <span class="project-tag">OpenWeather API</span>
+            <span class="project-tag">Vercel</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="proj-link">
-              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              View Repository
+            <a href="https://agri-moist-soil-dashboard.vercel.app/weather-sync" target="_blank" rel="noopener" class="proj-link live-btn">
+              🔗 Live Demo ↗
             </a>
-            <button onclick="openCertificateModal('certificates/Build_With_Bharat_4_Hackathon_Mohd_Shahnawaz.pdf', 'Build With Bharat 4 Hackathon Presentation')" class="proj-link">
-              📄 Presentation / Cert
+            <a href="https://github.com/ommaurya2580-beep/AGRI-MOIST-SOIL-DASHBOARD" target="_blank" rel="noopener" class="proj-link">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <button onclick="openCertificateModal('certificates/Build_With_Bharat_4_Hackathon_Mohd_Shahnawaz.pdf', 'Build With Bharat 4 Hackathon Certificate')" class="proj-link">
+              📄 Hackathon Cert
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. Sentinel AI -->
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-title-area">
+              <h3>🏢 Sentinel AI — Smart Society Security System</h3>
+            </div>
+            <div class="project-metric-pill">
+              Desktop Vision &amp; SQLite
+            </div>
+          </div>
+          <p class="project-desc">
+            Role-based security app with QR visitor passes, OpenCV face recognition, and SQLite audit logging.
+          </p>
+          <div class="project-tech-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">OpenCV (LBPH)</span>
+            <span class="project-tag">CustomTkinter</span>
+            <span class="project-tag">SQLite</span>
+            <span class="project-tag">QR Code</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system" target="_blank" rel="noopener" class="proj-link">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <button onclick="openCertificateModal('certificates/HackIIITD_ESYA26_Mohd_Shahnawaz.pdf', 'IIIT Delhi Hackathon Cert')" class="proj-link">
+              📄 IIIT Delhi Cert
             </button>
           </div>
         </div>
 
       </div>
+    </section>
 
-      <!-- Additional Projects -->
-      <div class="secondary-projects-grid">
-        <!-- Sentinel AI -->
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section-wrap" id="skills">
+      <div class="section-tag">// Technical Stack</div>
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-subtitle">Full-stack web technologies, asynchronous backend frameworks, data pipelines, and applied AI tools.</p>
+
+      <div class="skills-grid">
+        <!-- Frontend & Web -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <span>🏢</span>
-            <div>
-              <h3>Sentinel AI</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #059669;">30 FPS Edge Vision</span>
-            </div>
+            <span>🎨</span>
+            <h3>Frontend &amp; Web</h3>
           </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Residential gate security desktop app with OpenCV LBPH face recognition, QR passes, and SQLite audit logging.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
+          <div class="skill-pills">
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Next.js</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">JavaScript (ES6+)</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">Zustand</span>
+            <span class="skill-pill">Recharts</span>
+            <span class="skill-pill">React Flow</span>
           </div>
         </div>
 
-        <!-- BrandSentinel -->
+        <!-- Backend & APIs -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <span>🛡️</span>
-            <div>
-              <h3>BrandSentinel</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #dc2626;">Threat Intelligence</span>
-            </div>
+            <span>🚀</span>
+            <h3>Backend &amp; APIs</h3>
           </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Automated monitoring tool scanning DNS and web indices for trademark infringements, typosquatting, and token leaks.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/brandsentinel" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">asyncio</span>
+            <span class="skill-pill">Pydantic v2</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">Flask</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">Zod</span>
           </div>
         </div>
 
-        <!-- AI Attendance Assistant -->
+        <!-- Databases, Data & AI -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <span>📋</span>
-            <div>
-              <h3>AI Attendance Assistant</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #0284c7;">Touchless Vision</span>
-            </div>
+            <span>🧠</span>
+            <h3>Databases, Data &amp; AI</h3>
           </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Automated face-detection system logging touchless class attendance with automated Excel &amp; CSV timestamp synchronization.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/AI_Attendance_Assistant" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
+          <div class="skill-pills">
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">SQLite</span>
+            <span class="skill-pill">ChromaDB</span>
+            <span class="skill-pill">PySpark</span>
+            <span class="skill-pill">RAG Architectures</span>
+            <span class="skill-pill">LLM APIs</span>
+            <span class="skill-pill">OpenCV</span>
+            <span class="skill-pill">YOLO11</span>
           </div>
         </div>
 
-        <!-- Weather Pro Max -->
+        <!-- Languages & DevOps -->
         <div class="skill-card">
           <div class="skill-card-header">
-            <span>⛅</span>
-            <div>
-              <h3>Weather Pro Max</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #0284c7;">Live Radar Maps</span>
-            </div>
+            <span>🛠️</span>
+            <h3>Languages &amp; DevOps</h3>
           </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Meteorological telemetry dashboard with real-time OpenWeather feeds, interactive Leaflet geo-radar maps, and analytics charts.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/weather-pro-max" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
-          </div>
-        </div>
-
-        <!-- Kaun Banega Arabpati -->
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <span>🎯</span>
-            <div>
-              <h3>Kaun Banega Arabpati</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #d97706;">C++ &amp; Web Game</span>
-            </div>
-          </div>
-          <p style="font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 12px;">
-            Remake of the classic KBC quiz format with dynamic question trees, timer logic, audio lifelines, and a companion C++ CLI engine.
-          </p>
-          <div style="display: flex; gap: 8px;">
-            <a href="https://github.com/MohdShahnawaz7465/kaun-banega-arabpati" target="_blank" rel="noopener" class="proj-link">GitHub Repo →</a>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">C++</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Pytest</span>
+            <span class="skill-pill">Vercel</span>
+            <span class="skill-pill">Render</span>
           </div>
         </div>
       </div>
@@ -1497,9 +1779,9 @@
         <div class="hack-item">
           <div class="hack-info">
             <h4>🧭 UnsaidTalks Hackathon 2026 <span style="font-size: 0.75rem; color: var(--ink-muted); font-family: var(--font-mono);">· November 2026</span></h4>
-            <p>Engineered Compass — an AI career development platform featuring adaptive learning roadmaps, honest skill gap verification, and real GitHub project proof-of-readiness.</p>
+            <p>Built Compass — an interactive full-stack career readiness platform featuring React Flow skill roadmaps, Recharts radar visualizations, live Sandpack React test-drives, and typed Next.js API routes.</p>
           </div>
-          <a href="https://career-compass-puce-eta.vercel.app" target="_blank" rel="noopener" class="hack-cert-btn">
+          <a href="https://career-compass-puce-eta.vercel.app/" target="_blank" rel="noopener" class="hack-cert-btn">
             Live Demo ↗
           </a>
         </div>
@@ -1670,31 +1952,36 @@
     <!-- FOOTER & CONTACT -->
     <footer class="site-footer" id="contact">
       <div class="footer-connect">
-        <h2>Let's build something extraordinary.</h2>
-        <p style="color: var(--ink-secondary); max-width: 500px;">
-          Currently seeking Software Engineering and Applied AI/ML internships. Have a question or project in mind? Reach out!
+        <h2>Let's build something together.</h2>
+        <p style="color: var(--ink-secondary); max-width: 560px;">
+          Available immediately for Web Development, Frontend (React / Next.js), Backend (Python FastAPI / Node.js), and Full-Stack Engineering internships (On-site / Hybrid / Remote).
         </p>
 
-        <div class="email-copy-pill" id="copy-email-btn" onclick="copyEmailToClipboard()">
-          <span>📧 shane74570@gmail.com</span>
-          <span style="font-size: 0.8rem; color: var(--ink-muted);">(click to copy)</span>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+          <div class="email-copy-pill" id="copy-email-btn" onclick="copyEmailToClipboard()">
+            <span>📧 shane74570@gmail.com</span>
+            <span style="font-size: 0.8rem; color: var(--ink-muted);">(click to copy)</span>
+          </div>
+          <a href="tel:+917457067665" class="email-copy-pill" style="text-decoration: none;">
+            <span>📞 +91-7457067665</span>
+          </a>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px;">
-          <a href="https://codeforces.com/profile/Mohd_Shahnawaz" target="_blank" rel="noopener" class="btn-outline">Codeforces</a>
-          <a href="https://www.codechef.com/users/shahna_123" target="_blank" rel="noopener" class="btn-outline">CodeChef</a>
-          <a href="https://www.geeksforgeeks.org/profile/shane7799y" target="_blank" rel="noopener" class="btn-outline">GeeksforGeeks</a>
-          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-outline">LeetCode</a>
           <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
           <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
-          <button onclick="openCertificateModal('Mohd_Shahnawaz_Resume.pdf', 'Mohd Shahnawaz — Official Résumé')" class="btn-main">
-            View Résumé ↗
+          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="btn-outline">LeetCode</a>
+          <a href="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" download="Mohd_Shahnawaz_FullStack_Web_Resume.pdf" class="btn-main">
+            Download Résumé (PDF) ↓
+          </a>
+          <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="btn-outline">
+            Preview Résumé ↗
           </button>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>Designed for Mohd Shahnawaz · Hosted on GitHub Pages · © 2026</p>
+        <p>Mohd Shahnawaz · Greater Noida (Delhi-NCR) · © 2026</p>
       </div>
     </footer>
 
@@ -1706,6 +1993,7 @@
       <div class="cert-modal-header">
         <h3 class="cert-modal-title" id="cert-modal-title">Document Preview</h3>
         <div class="cert-modal-actions">
+          <a id="cert-modal-download" href="#" download class="cert-modal-open-tab">Download ↓</a>
           <a id="cert-modal-external" href="#" target="_blank" rel="noopener" class="cert-modal-open-tab">Open in New Tab ↗</a>
           <button class="cert-modal-close" onclick="closeCertificateModalDirect()">✕</button>
         </div>
@@ -1853,11 +2141,13 @@
     const certIframe = document.getElementById('cert-iframe');
     const certModalTitle = document.getElementById('cert-modal-title');
     const certModalExternal = document.getElementById('cert-modal-external');
+    const certModalDownload = document.getElementById('cert-modal-download');
 
     function openCertificateModal(pdfUrl, title) {
       certModalTitle.textContent = title || 'Document Preview';
       certIframe.src = pdfUrl;
       certModalExternal.href = pdfUrl;
+      certModalDownload.href = pdfUrl;
       certModal.classList.add('active');
       document.body.style.overflow = 'hidden';
     }
