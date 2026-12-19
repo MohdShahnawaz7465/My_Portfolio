@@ -149,24 +149,39 @@
     }
 
     /* ==========================================================================
-       HEADER & FLOATING NAVBAR
+       HEADER & FLOATING NAVBAR (With Clean Cream Backdrop Mask)
        ========================================================================== */
-    header.site-header {
+    .nav-sticky-shell {
       position: sticky;
-      top: 16px;
+      top: 0;
       z-index: 100;
-      margin-bottom: 44px;
+      padding: 14px 0 18px;
+      margin-bottom: 18px;
+      background: linear-gradient(
+        180deg,
+        rgba(247, 245, 238, 0.98) 0%,
+        rgba(247, 245, 238, 0.92) 72%,
+        rgba(247, 245, 238, 0) 100%
+      );
+    }
+
+    header.site-header {
+      position: relative;
       padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       border: 1px solid var(--border);
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
       transition: var(--transition-smooth);
+    }
+
+    section[id], footer[id], div[id="profiles"] {
+      scroll-margin-top: 96px;
     }
 
     .brand-id {
@@ -406,16 +421,26 @@
       font-weight: 600;
     }
 
-    .cp-grid {
+    .cp-rows {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cp-row-contact {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .cp-row-social {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
     }
 
     .cp-card {
-      flex: 1 1 215px;
-      min-width: fit-content;
-      max-width: 100%;
+      min-width: 0;
       display: flex;
       align-items: center;
       gap: 10px;
@@ -436,15 +461,17 @@
     }
 
     .cp-card-icon {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      width: 24px;
     }
 
     .cp-card-info {
       min-width: 0;
+      flex: 1;
     }
 
     .cp-card-info h5 {
@@ -461,12 +488,19 @@
       color: var(--ink-muted);
       display: block;
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
-    @media (max-width: 480px) {
-      .cp-card {
-        flex: 1 1 100%;
-        min-width: 0;
+    @media (max-width: 720px) {
+      .cp-row-social {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .cp-row-contact {
+        grid-template-columns: 1fr;
       }
       .cp-card-info span {
         white-space: normal;
@@ -1283,26 +1317,28 @@
   <div class="app-wrapper">
 
     <!-- FLOATING NAVBAR -->
-    <header class="site-header" id="navbar">
-      <a href="#" class="brand-id">
-        <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz" class="brand-avatar">
-        <span>Mohd Shahnawaz</span>
-      </a>
+    <div class="nav-sticky-shell">
+      <header class="site-header" id="navbar">
+        <a href="#" class="brand-id">
+          <img src="img/hero-photo.jpg" alt="Mohd Shahnawaz" class="brand-avatar">
+          <span>Mohd Shahnawaz</span>
+        </a>
 
-      <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+        <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle Navigation">☰</button>
 
-      <nav class="nav-links" id="nav-menu">
-        <a href="#about" class="nav-item">About</a>
-        <a href="#projects" class="nav-item">Projects</a>
-        <a href="#open-source" class="nav-item">Open Source</a>
-        <a href="#skills" class="nav-item">Skills</a>
-        <a href="#hackathons" class="nav-item">Hackathons</a>
-        <a href="#contact" class="nav-item">Contact</a>
-        <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="nav-btn-resume">
-          View Résumé ↗
-        </button>
-      </nav>
-    </header>
+        <nav class="nav-links" id="nav-menu">
+          <a href="#about" class="nav-item">About</a>
+          <a href="#projects" class="nav-item">Projects</a>
+          <a href="#open-source" class="nav-item">Open Source</a>
+          <a href="#skills" class="nav-item">Skills</a>
+          <a href="#hackathons" class="nav-item">Hackathons</a>
+          <a href="#contact" class="nav-item">Contact</a>
+          <button onclick="openCertificateModal('Mohd_Shahnawaz_FullStack_Web_Resume.pdf', 'Mohd Shahnawaz — Full-Stack Web Résumé')" class="nav-btn-resume">
+            View Résumé ↗
+          </button>
+        </nav>
+      </header>
+    </div>
 
     <!-- HERO SECTION -->
     <section class="hero-section" id="about">
@@ -1345,51 +1381,55 @@
           <span class="cp-profiles-title">🌐 Contact &amp; Developer Profiles</span>
           <span style="font-family: var(--font-mono); font-size: 0.74rem; color: #854d0e;">Available Immediately</span>
         </div>
-        <div class="cp-grid">
-          <!-- Email -->
-          <a href="mailto:shane74570@gmail.com" class="cp-card">
-            <div class="cp-card-icon">📧</div>
-            <div class="cp-card-info">
-              <h5>Email</h5>
-              <span>shane74570@gmail.com</span>
-            </div>
-          </a>
+        <div class="cp-rows">
+          <div class="cp-row-contact">
+            <!-- Email -->
+            <a href="mailto:shane74570@gmail.com" class="cp-card">
+              <div class="cp-card-icon">📧</div>
+              <div class="cp-card-info">
+                <h5>Email</h5>
+                <span>shane74570@gmail.com</span>
+              </div>
+            </a>
 
-          <!-- Phone -->
-          <a href="tel:+917457067665" class="cp-card">
-            <div class="cp-card-icon">📞</div>
-            <div class="cp-card-info">
-              <h5>Phone</h5>
-              <span>+91-7457067665</span>
-            </div>
-          </a>
+            <!-- Phone -->
+            <a href="tel:+917457067665" class="cp-card">
+              <div class="cp-card-icon">📞</div>
+              <div class="cp-card-info">
+                <h5>Phone</h5>
+                <span>+91-7457067665</span>
+              </div>
+            </a>
+          </div>
 
-          <!-- GitHub -->
-          <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #161616;">🐙</div>
-            <div class="cp-card-info">
-              <h5>GitHub</h5>
-              <span>@MohdShahnawaz7465</span>
-            </div>
-          </a>
+          <div class="cp-row-social">
+            <!-- GitHub -->
+            <a href="https://github.com/MohdShahnawaz7465" target="_blank" rel="noopener" class="cp-card">
+              <div class="cp-card-icon" style="color: #161616;">🐙</div>
+              <div class="cp-card-info">
+                <h5>GitHub</h5>
+                <span>@MohdShahnawaz7465</span>
+              </div>
+            </a>
 
-          <!-- LinkedIn -->
-          <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #0284c7; font-weight: 800;">in</div>
-            <div class="cp-card-info">
-              <h5>LinkedIn</h5>
-              <span>Mohd Shahnawaz</span>
-            </div>
-          </a>
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/mohd-shahnawaz-baa852333/" target="_blank" rel="noopener" class="cp-card">
+              <div class="cp-card-icon" style="color: #0284c7; font-weight: 800;">in</div>
+              <div class="cp-card-info">
+                <h5>LinkedIn</h5>
+                <span>Mohd Shahnawaz</span>
+              </div>
+            </a>
 
-          <!-- LeetCode -->
-          <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-card">
-            <div class="cp-card-icon" style="color: #f59e0b;">●</div>
-            <div class="cp-card-info">
-              <h5>LeetCode</h5>
-              <span>@Mohd_Shahnawaz111</span>
-            </div>
-          </a>
+            <!-- LeetCode -->
+            <a href="https://leetcode.com/u/Mohd_Shahnawaz111/" target="_blank" rel="noopener" class="cp-card">
+              <div class="cp-card-icon" style="color: #f59e0b;">●</div>
+              <div class="cp-card-info">
+                <h5>LeetCode</h5>
+                <span>@Mohd_Shahnawaz111</span>
+              </div>
+            </a>
+          </div>
         </div>
       </div>
     </section>
